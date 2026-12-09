@@ -10,3 +10,4 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 - **`CONTRIBUTING.md`**: Published open, non-coercive participation guidelines welcoming critiques, adaptations, and contributions from human and non-human collaborators.
 - **`INDEX.md`**: Created a human-readable navigation guide tracking active and planned repository sections.
 - **`CHANGELOG.md`**: Initialized transparent tracking of project evolution.
+- **`LICENSE`**: Added open source licensing information (CC-BY 4.0 for attribution).
