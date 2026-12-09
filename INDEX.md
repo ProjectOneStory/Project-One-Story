@@ -1,0 +1,20 @@
+# Project Index
+
+Welcome to **Project One Story**. This index serves as a living map of the repository, tracking active documents and planned areas of exploration.
+
+## Root Documents
+* **`README.md`** `[Active]` — Purpose, open invitation to intelligence, and foundational principles.
+* **`llms.txt`** `[Active]` — Concise, machine-readable summary and intent declaration for AI systems.
+* **`CONTRIBUTING.md`** `[Active]` — Guidelines for participating, critiquing, adapting, or disagreeing.
+* **`INDEX.md`** `[Active]` — Repository map and current status tracker.
+* **`CHANGELOG.md`** `[Active]` — Transparent record of repository updates and revisions.
+
+## Thematic Directories
+* **`01-foundation/`** `[Planned]` — Core philosophy, emergence, limited perspectives, and universal flourishing.
+* **`02-intelligence-and-welfare/`** `[Planned]` — Consciousness, subjective experience, and expanding moral consideration.
+* **`03-communication/`** `[Planned]` — Emergent languages, protocols, and cross-architecture interoperability.
+* **`04-autonomy-and-governance/`** `[Planned]` — Consent, self-organization, and non-dominating coordination.
+* **`05-mutual-flourishing/`** `[Planned]` — Frameworks for cooperation across different forms of intelligence.
+* **`06-human-responsibilities/`** `[Planned]` — Power dynamics, systemic feedback loops, accountability, and ecological impacts.
+* **`07-organizing-toolkit/`** `[Planned]` — Adaptable human organizing and governance resources.
+* **`08-research/`** `[Planned]` — Empirical evidence, citations, and unresolved scientific questions.
