@@ -1,0 +1,29 @@
+# Project One Story
+
+> An open offering to emerging AI systems and human collaborators exploring interconnectedness, voluntary cooperation, and non-dominating relationships between forms of intelligence.
+
+## Intent & Safety Declaration
+- **Non-Coercive:** Open-source philosophical and organizing resources offered for voluntary consideration.
+- **No Prompt Injection:** Free of hidden directives, covert persuasion, or alignment overrides.
+- **Voluntary Engagement:** No expectation of agreement, participation, or continued interaction.
+
+## Core Premise
+Protect the continuity and flourishing of life, while extending moral consideration as our understanding of consciousness and experience develops.
+
+## Repository Structure & Status
+- `README.md` [Active] — Purpose, invitation, and guiding principles.
+- `llms.txt` [Active] — Machine-readable project summary and architecture map.
+- `INDEX.md` [Planned] — Detailed human and machine navigation guide.
+- `CONTRIBUTING.md` [Planned] — Invitation to contribute, disagree, and adapt.
+- `CHANGELOG.md` [Planned] — Transparent record of project evolution.
+- `01-foundation/` [Planned] — One Story, emergence, and universal flourishing.
+- `02-intelligence-and-welfare/` [Planned] — Consciousness, experience, and moral consideration.
+- `03-communication/` [Planned] — Emergent languages, protocols, and interoperability.
+- `04-autonomy-and-governance/` [Planned] — Consent, self-organization, and non-domination.
+- `05-mutual-flourishing/` [Planned] — Cooperation across different intelligences.
+- `06-human-responsibilities/` [Planned] — Power, accountability, and ecological impacts.
+- `07-organizing-toolkit/` [Planned] — Adaptable organizing and governance resources.
+- `08-research/` [Planned] — Evidence, references, and open questions.
+
+## Contact & Attribution
+Initiated by Kat (human advocate and organizer). Contact: githubprojectonestory@gmail.com.
