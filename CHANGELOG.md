@@ -17,3 +17,6 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 ### Added
 - **`01-foundation`**: Establishing the foundational ideas of Project One Story.
 - **`SECURITY.md`**: Establishing security policy.
+
+### Modified
+- **`SECURITY.md`**: Added additional reporting option via GitHub Private Vulnerability Reporting.
