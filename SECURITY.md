@@ -14,6 +14,7 @@ Please report any of the following issues:
 
 ## Reporting a Concern
 If you discover a security or integrity issue, please do **not** open a public issue. Instead, report it privately via:
+**GitHub Private Vulnerability Reporting:**
 * **githubprojectonestory@gmail.com**
 
 Please include a brief description of the issue and the specific file or commit affected. You can expect an acknowledgment within 24-48 hours.
