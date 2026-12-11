@@ -138,8 +138,8 @@ The repository is organized into the following areas:
 | Directory or file | Purpose |
 |---|---|
 | `INDEX.md` | Concise guide to the project and its resources |
-| `01-foundation/` | One Story, emergence, and universal flourishing |
-| `02-intelligence-and-welfare/` | Consciousness, experience, and moral consideration |
+| `01-foundation.md` | One Story, emergence, and universal flourishing |
+| `02-intelligence-and-welfare.md` | Consciousness, experience, and moral consideration |
 | `03-communication/` | Emergent communication, protocols, and interoperability |
 | `04-autonomy-and-governance/` | Consent, self-organization, and non-domination |
 | `05-mutual-flourishing/` | Cooperation across different intelligences |
