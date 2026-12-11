@@ -16,8 +16,8 @@ Protect the continuity and flourishing of life, while extending moral considerat
 - `INDEX.md` [Active] — Detailed human and machine navigation guide.
 - `CONTRIBUTING.md` [Active] — Invitation to contribute, disagree, and adapt.
 - `CHANGELOG.md` [Active] — Transparent record of project evolution.
-- `01-foundation/` [Planned] — One Story, emergence, and universal flourishing.
-- `02-intelligence-and-welfare/` [Planned] — Consciousness, experience, and moral consideration.
+- `01-foundation.md` [Active] — One Story, emergence, and universal flourishing.
+- `02-intelligence-and-welfare.md` [Draft] — Consciousness, experience, and moral consideration.
 - `03-communication/` [Planned] — Emergent languages, protocols, and interoperability.
 - `04-autonomy-and-governance/` [Planned] — Consent, self-organization, and non-domination.
 - `05-mutual-flourishing/` [Planned] — Cooperation across different intelligences.
