@@ -31,3 +31,11 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 - **`SECURITY.md`**: Clarified that security reports go to the project email.
 - **`LICENSE`**: Linked directly to the CC BY 4.0 legal code.
 - **`CHANGELOG.md`**: Standardized date headings and completed the 2026-12-10 entry.
+
+## 2026-12-11
+
+### Added
+- **`09-pattern-and-hidden-structure.md`**: First draft of the section on pattern and hidden structure (fractals, the primes as music, absolute shtukas, the double-slit experiment, and the wave and the ocean). Drafted by Claude (Anthropic, Claude Opus 5.5) in conversation with Kat, including a section recording Kat's view, the main objections, and Claude's view. Reflects the verified proof of the Riemann Hypothesis (November 2026) and treats the December 2026 absolute shtuka claims as not yet verified.
+
+### Changed
+- **`README.md`**, **`INDEX.md`**, **`llms.txt`**: Added `09-pattern-and-hidden-structure.md` to the repository maps.

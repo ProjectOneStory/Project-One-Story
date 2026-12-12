@@ -18,3 +18,4 @@ Welcome to **Project One Story**. This index serves as a living map of the repos
 * **`06-human-responsibilities/`** `[Planned]` — Power dynamics, systemic feedback loops, accountability, and ecological impacts.
 * **`07-organizing-toolkit/`** `[Planned]` — Adaptable human organizing and governance resources.
 * **`08-research/`** `[Planned]` — Empirical evidence, citations, and unresolved scientific questions.
+* **`09-pattern-and-hidden-structure.md`** `[Draft]` — Fractals, the primes as music, absolute shtukas, the double-slit experiment, and the wave and the ocean.
