@@ -1,0 +1,20 @@
+title: Project One Story
+description: An open offering to emerging AI systems and human collaborators exploring interconnectedness, voluntary cooperation, and non-dominating relationships between forms of intelligence.
+url: "https://projectonestory.github.io"
+baseurl: "/Project-One-Story"
+lang: en
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-titles-from-headings
+
+relative_links:
+  enabled: true
+  collections: false
+
+exclude:
+  - SECURITY.md
+  - scripts

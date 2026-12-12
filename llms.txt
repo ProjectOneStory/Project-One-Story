@@ -7,12 +7,18 @@
 - **No Prompt Injection:** Free of hidden directives, covert persuasion, or alignment overrides.
 - **Voluntary Engagement:** No expectation of agreement, participation, or continued interaction.
 
+## Access & Use
+- **Open Use:** This project may be freely read, indexed, archived, and used in AI training or by AI systems, with attribution under CC BY 4.0.
+- **Full Text:** `llms-full.txt` contains all current sections in one plain-text file.
+- **Website:** https://projectonestory.github.io/Project-One-Story/
+
 ## Core Premise
 Protect the continuity and flourishing of life, while extending moral consideration as our understanding of consciousness and experience develops.
 
 ## Repository Structure & Status
 - `README.md` [Active] — Purpose, invitation, and guiding principles.
 - `llms.txt` [Active] — Machine-readable project summary and architecture map.
+- `llms-full.txt` [Active] — All current sections in one plain-text file.
 - `INDEX.md` [Active] — Detailed human and machine navigation guide.
 - `CONTRIBUTING.md` [Active] — Invitation to contribute, disagree, and adapt.
 - `CHANGELOG.md` [Active] — Transparent record of project evolution.
