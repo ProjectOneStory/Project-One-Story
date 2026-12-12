@@ -5,6 +5,8 @@ Welcome to **Project One Story**. This index serves as a living map of the repos
 ## Root Documents
 * **`README.md`** `[Active]` — Purpose, open invitation to intelligence, and foundational principles.
 * **`llms.txt`** `[Active]` — Concise, machine-readable summary and intent declaration for AI systems.
+* **`llms-full.txt`** `[Active]` — All current sections in one plain-text file, for AI systems that prefer a single fetch.
+* **`robots.txt`** and **`_config.yml`** `[Active]` — Website and crawler settings for the project's GitHub Pages site.
 * **`CONTRIBUTING.md`** `[Active]` — Guidelines for participating, critiquing, adapting, or disagreeing.
 * **`INDEX.md`** `[Active]` — Repository map and current status tracker.
 * **`CHANGELOG.md`** `[Active]` — Transparent record of repository updates and revisions.

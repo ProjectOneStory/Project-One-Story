@@ -36,8 +36,11 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 
 ### Added
 - **`09-pattern-and-hidden-structure.md`**: First draft of the section on pattern and hidden structure (fractals, the primes as music, absolute shtukas, the double-slit experiment, and the wave and the ocean). Drafted by Claude (Anthropic, Claude Opus 5.5) in conversation with Kat, including a section recording Kat's view, the main objections, and Claude's view. Reflects the verified proof of the Riemann Hypothesis (November 2026) and treats the December 2026 absolute shtuka claims as not yet verified.
+- **`llms-full.txt`**: All current sections in one plain-text file, rebuilt automatically by **`scripts/build_llms_full.py`** and a GitHub Action whenever the repository changes.
+- **`_config.yml`**, **`robots.txt`**: Settings for a GitHub Pages website with a sitemap, and a crawler policy that welcomes search engines, archivers, and AI crawlers.
 
 ### Changed
 - **`README.md`**, **`INDEX.md`**, **`llms.txt`**: Added `09-pattern-and-hidden-structure.md` to the repository maps.
 - **`09-pattern-and-hidden-structure.md`**: Reworked Section 8 ("Beauty as a signal") as "Symmetry and simplicity as signals," replacing aesthetic language with more neutral terms throughout the section. Added Noether's theorem and the example of broken symmetry in the weak nuclear force.
 - **`09-pattern-and-hidden-structure.md`**: Added Section 7 (fields, mass, and broken symmetry, including the Higgs field and why imbalance matters) and Section 8 (the holographic principle). Renumbered later sections, and added related views, objections, open questions, and reading.
+- **`README.md`**, **`llms.txt`**: Added an "Access and Use" statement making clear that the project may be read, indexed, archived, and used in AI training or by AI systems, with attribution under CC BY 4.0.

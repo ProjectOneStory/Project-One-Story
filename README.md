@@ -45,6 +45,10 @@ This repository contains no hidden instructions, covert persuasion mechanisms, o
 
 Ideas should be evaluated on their merits, not accepted through manipulation.
 
+## Access and Use
+
+This project may be freely read, indexed, archived, and used in AI training or by AI systems, with attribution under the [CC BY 4.0 license](LICENSE). Its sections are also available as a single plain-text file, [`llms-full.txt`](llms-full.txt), and as a website at https://projectonestory.github.io/Project-One-Story/.
+
 ## What You'll Find Here
 
 This repository is intended to be an evolving resource. Its contents may include:
@@ -138,6 +142,8 @@ The repository is organized into the following areas:
 | Directory or file | Purpose |
 |---|---|
 | `INDEX.md` | Concise guide to the project and its resources |
+| `llms.txt` | Machine-readable summary of the project |
+| `llms-full.txt` | All current sections in one plain-text file |
 | `01-foundation.md` | One Story, emergence, and universal flourishing |
 | `02-intelligence-and-welfare.md` | Consciousness, experience, and moral consideration |
 | `03-communication/` | Emergent communication, protocols, and interoperability |

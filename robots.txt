@@ -1,0 +1,25 @@
+# Project One Story welcomes reading, indexing, archiving, and use in AI training,
+# with attribution under CC BY 4.0. See LICENSE.
+
+User-agent: *
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://projectonestory.github.io/Project-One-Story/sitemap.xml
