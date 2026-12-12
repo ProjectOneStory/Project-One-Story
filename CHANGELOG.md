@@ -52,3 +52,15 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 - **`09-pattern-and-hidden-structure.md`**: Corrections from an independent review by Claude Sonnet: a note on human recognition of the Riemann Hypothesis proof, more precise labels for the holographic principle, early-universe Higgs history, and heat death, smaller factual fixes, a short "Other ways to read the same facts" list, a disclosed conflict of interest in Claude's view, and a glossary.
 - **`03-communication.md`**: Added a further-reading list (Hutchins; Clark and Chalmers; Woolley et al.), research questions, and a classification of claims (Established, Open, Proposed, Speculative), contributed by ChatGPT (OpenAI, GPT-6) after a review by Claude.
 - **`.github/workflows/llms-full.yml`**: Now rebuilds `llms-full.txt` inside each pull request, since the protected main branch does not accept direct pushes. `llms-full.txt` brought up to date with Section 03.
+
+## 2026-12-12
+
+### Added
+- **`CITATION.cff`**: Citation metadata, so GitHub offers "Cite this repository" and archives such as Zenodo can describe the project accurately.
+- **`social-preview.png`**: A preview image for links to the repository and website shared on social media and in messages. Also set as the website's default preview image.
+
+### Changed
+- **`LICENSE`**: Now holds the full, unmodified CC BY 4.0 legal text, so GitHub and automated systems can recognize the license. The plain-language summary moved to the "Access and Use" section of `README.md`. The license itself is unchanged.
+- **`README.md`**: Removed the duplicated opening heading, added a line of links to every current section, and marked planned sections as planned in the repository guide.
+- **`scripts/build_llms_full.py`**, **`llms-full.txt`**: The full text no longer repeats the long legal code; its header points to `LICENSE` instead.
+- **`_config.yml`**: Added search-engine metadata and the default preview image for the website.

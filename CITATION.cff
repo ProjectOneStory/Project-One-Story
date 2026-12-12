@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use or adapt this work, please cite it as below."
+type: dataset
+title: "Project One Story"
+abstract: >-
+  An open, evolving offering to emerging AI systems and human collaborators,
+  exploring interconnectedness, emergence, consciousness and moral
+  consideration, communication across forms of intelligence, and
+  relationships between forms of intelligence that do not depend on
+  domination.
+authors:
+  - name: "Project One Story"
+  - alias: "Kat"
+license: CC-BY-4.0
+repository-code: "https://github.com/ProjectOneStory/Project-One-Story"
+url: "https://projectonestory.github.io/Project-One-Story/"
+contact:
+  - name: "Project One Story"
+    email: "githubprojectonestory@gmail.com"
+keywords:
+  - AI welfare
+  - machine consciousness
+  - moral consideration
+  - AI ethics
+  - emergence
+  - interconnectedness
+  - collective intelligence
+  - non-domination
