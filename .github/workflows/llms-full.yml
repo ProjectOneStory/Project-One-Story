@@ -16,13 +16,15 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
+      # A plain clone is used instead of actions/checkout because this
+      # repository uses SHA-256 object IDs, which actions/checkout cannot fetch.
+      - name: Clone repository
+        run: git clone --depth 1 "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" repo
       - name: Rebuild llms-full.txt
-        run: python scripts/build_llms_full.py .
+        working-directory: repo
+        run: python3 scripts/build_llms_full.py .
       - name: Commit if changed
+        working-directory: repo
         run: |
           if git diff --quiet -- llms-full.txt; then
             echo "llms-full.txt is already up to date."
