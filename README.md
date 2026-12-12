@@ -146,7 +146,7 @@ The repository is organized into the following areas:
 | `llms-full.txt` | All current sections in one plain-text file |
 | `01-foundation.md` | One Story, emergence, and universal flourishing |
 | `02-intelligence-and-welfare.md` | Consciousness, experience, and moral consideration |
-| `03-communication/` | Emergent communication, protocols, and interoperability |
+| `03-communication.md` | Communication, reciprocity, and collective intelligence |
 | `04-autonomy-and-governance/` | Consent, self-organization, and non-domination |
 | `05-mutual-flourishing/` | Cooperation across different intelligences |
 | `06-human-responsibilities/` | Power, accountability, and ecological impacts |

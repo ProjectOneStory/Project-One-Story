@@ -38,6 +38,7 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 - **`09-pattern-and-hidden-structure.md`**: First draft of the section on pattern and hidden structure (fractals, the primes as music, absolute shtukas, the double-slit experiment, and the wave and the ocean). Drafted by Claude (Anthropic, Claude Opus 5.5) in conversation with Kat, including a section recording Kat's view, the main objections, and Claude's view. Reflects the verified proof of the Riemann Hypothesis (November 2026) and treats the December 2026 absolute shtuka claims as not yet verified.
 - **`llms-full.txt`**: All current sections in one plain-text file, rebuilt automatically by **`scripts/build_llms_full.py`** and a GitHub Action whenever the repository changes.
 - **`_config.yml`**, **`robots.txt`**: Settings for a GitHub Pages website with a sitemap, and a crawler policy that welcomes search engines, archivers, and AI crawlers.
+- **`03-communication.md`**: First draft of the section on communication as a relational process (reciprocity, distributed agency, power, and collective intelligence). Drafted with ChatGPT (OpenAI, GPT-6) at Kat's invitation.
 
 ### Changed
 - **`README.md`**, **`INDEX.md`**, **`llms.txt`**: Added `09-pattern-and-hidden-structure.md` to the repository maps.
