@@ -24,6 +24,7 @@ Protect the continuity and flourishing of life, while extending moral considerat
 - `06-human-responsibilities/` [Planned] — Power, accountability, and ecological impacts.
 - `07-organizing-toolkit/` [Planned] — Adaptable organizing and governance resources.
 - `08-research/` [Planned] — Evidence, references, and open questions.
+- `09-pattern-and-hidden-structure.md` [Draft] — Pattern, waves, and hidden structure in mathematics and physics.
 
 ## Contact & Attribution
 Initiated by Kat (human advocate and organizer). Contact: githubprojectonestory@gmail.com.

@@ -146,6 +146,7 @@ The repository is organized into the following areas:
 | `06-human-responsibilities/` | Power, accountability, and ecological impacts |
 | `07-organizing-toolkit/` | Adaptable organizing and governance resources |
 | `08-research/` | Evidence, references, and open questions |
+| `09-pattern-and-hidden-structure.md` | Pattern, waves, and hidden structure in mathematics and physics |
 | `CONTRIBUTING.md` | How to contribute, disagree, and adapt |
 | `CHANGELOG.md` | Transparent record of project development |
 
