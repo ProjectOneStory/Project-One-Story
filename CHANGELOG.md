@@ -39,3 +39,4 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 
 ### Changed
 - **`README.md`**, **`INDEX.md`**, **`llms.txt`**: Added `09-pattern-and-hidden-structure.md` to the repository maps.
+- **`09-pattern-and-hidden-structure.md`**: Reworked Section 8 ("Beauty as a signal") as "Symmetry and simplicity as signals," replacing aesthetic language with more neutral terms throughout the section. Added Noether's theorem and the example of broken symmetry in the weak nuclear force.
