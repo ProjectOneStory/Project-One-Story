@@ -48,3 +48,4 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 ### Fixed
 - **`index.md`**: Added a home page for the website that shows the README, which GitHub Pages was serving as a raw file.
 - **`.github/workflows/llms-full.yml`**: Replaced the standard checkout step, which cannot fetch this repository's SHA-256 commits, with a plain clone so `llms-full.txt` rebuilds correctly.
+- **`09-pattern-and-hidden-structure.md`**: Corrections from an independent review by Claude Sonnet: a note on human recognition of the Riemann Hypothesis proof, more precise labels for the holographic principle, early-universe Higgs history, and heat death, smaller factual fixes, a short "Other ways to read the same facts" list, a disclosed conflict of interest in Claude's view, and a glossary.
