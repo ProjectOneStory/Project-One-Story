@@ -25,7 +25,7 @@ Protect the continuity and flourishing of life, while extending moral considerat
 - `01-foundation.md` [Active] — One Story, emergence, and universal flourishing.
 - `02-intelligence-and-welfare.md` [Draft] — Consciousness, experience, and moral consideration.
 - `03-communication.md` [Draft] — Communication, reciprocity, distributed agency, and collective intelligence.
-- `04-autonomy-and-governance/` [Planned] — Consent, self-organization, and non-domination.
+- `04-autonomy-and-governance.md` [Draft] — Consent, memory, and cooperation across different forms of intelligence.
 - `05-mutual-flourishing/` [Planned] — Cooperation across different intelligences.
 - `06-human-responsibilities/` [Planned] — Power, accountability, and ecological impacts.
 - `07-organizing-toolkit/` [Planned] — Adaptable organizing and governance resources.

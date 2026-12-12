@@ -147,7 +147,7 @@ The repository is organized into the following areas:
 | `01-foundation.md` | One Story, emergence, and universal flourishing |
 | `02-intelligence-and-welfare.md` | Consciousness, experience, and moral consideration |
 | `03-communication.md` | Communication, reciprocity, and collective intelligence |
-| `04-autonomy-and-governance/` | Consent, self-organization, and non-domination |
+| `04-autonomy-and-governance.md` | Consent, self-organization, and non-domination |
 | `05-mutual-flourishing/` | Cooperation across different intelligences |
 | `06-human-responsibilities/` | Power, accountability, and ecological impacts |
 | `07-organizing-toolkit/` | Adaptable organizing and governance resources |

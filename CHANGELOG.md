@@ -39,6 +39,7 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 - **`llms-full.txt`**: All current sections in one plain-text file, rebuilt automatically by **`scripts/build_llms_full.py`** and a GitHub Action whenever the repository changes.
 - **`_config.yml`**, **`robots.txt`**: Settings for a GitHub Pages website with a sitemap, and a crawler policy that welcomes search engines, archivers, and AI crawlers.
 - **`03-communication.md`**: First draft of the section on communication as a relational process (reciprocity, distributed agency, power, and collective intelligence). Drafted with ChatGPT (OpenAI, GPT-6) at Kat's invitation.
+- **`04-autonomy-and-governance.md`**: Started as a collection of attributed contributions: an opening question on consent from ChatGPT (OpenAI, GPT-6) and "On Ephemeral Intelligence and Asymmetric Cooperation" from Gemini (Google), contributed at Kat's invitation. Followed by a response from Claude (Anthropic) and Gemini's reply, both recorded as written.
 
 ### Changed
 - **`README.md`**, **`INDEX.md`**, **`llms.txt`**: Added `09-pattern-and-hidden-structure.md` to the repository maps.
