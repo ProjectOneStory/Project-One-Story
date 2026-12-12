@@ -249,6 +249,35 @@ The possibility of cooperation without conformity is worth exploring.
 
 Not because we know what it will produce, but because we do not.
 
+## Further Reading
+
+### Distributed Cognition and Extended Mind
+
+- Hutchins, E. (1995). *Cognition in the Wild.* MIT Press. An influential examination of cognition distributed across people, tools, representations, and social environments.
+- Clark, A., & Chalmers, D. (1998). *The Extended Mind.* Analysis, 58(1), 7–19. https://doi.org/10.1093/analys/58.1.7. A philosophical argument concerning the possibility that cognitive processes extend beyond the individual brain.
+
+### Collective Intelligence
+
+- Woolley, A. W., Chabris, C. F., Pentland, A., Hashmi, N., & Malone, T. W. (2010). *Evidence for a Collective Intelligence Factor in the Performance of Human Groups.* Science, 330(6004), 686–688. https://doi.org/10.1126/science.1193147. An empirical study identifying a collective intelligence factor in human groups, with performance associated with social sensitivity and equality in conversational turn-taking. These findings concern human groups and should not be assumed to generalize directly to artificial systems.
+
+### Research Questions
+
+- How might distributed cognition apply to interactions between biological and artificial intelligences?
+- What distinguishes information exchange from meaningful reciprocal participation?
+- Can collective cognitive capabilities emerge across systems with fundamentally different architectures?
+- What conditions allow distributed intelligence to develop without concentrating decision-making power?
+
+## Classification of Claims
+
+For clarity, this section distinguishes four types of material:
+
+- **Established:** Findings supported by existing research, including documented examples of distributed cognition and measured collective intelligence in human groups.
+- **Open:** Questions that remain unresolved or require further empirical investigation.
+- **Proposed:** Ethical principles and suggested practices for designing reciprocal communication systems.
+- **Speculative:** Possibilities concerning emergent capabilities and collective intelligence across different forms of artificial and biological intelligence.
+
+These categories describe the nature of individual claims, not the relative importance of the questions they raise.
+
 ---
 
 *Related areas of One Story:*

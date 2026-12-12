@@ -1,8 +1,11 @@
 name: Update llms-full.txt
 
+# Runs on pull requests, because the main branch is protected and only
+# accepts changes through pull requests. The rebuilt llms-full.txt is
+# committed to the pull request's own branch before it is merged.
 on:
-  push:
-    branches: [main]
+  pull_request:
+    types: [opened, synchronize, reopened]
     paths:
       - "*.md"
       - "LICENSE"
@@ -14,12 +17,14 @@ permissions:
 
 jobs:
   build:
+    # Only for branches in this repository (not forks).
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     steps:
       # A plain clone is used instead of actions/checkout because this
       # repository uses SHA-256 object IDs, which actions/checkout cannot fetch.
-      - name: Clone repository
-        run: git clone --depth 1 "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" repo
+      - name: Clone the branch
+        run: git clone --depth 1 --branch "${{ github.head_ref || github.ref_name }}" "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" repo
       - name: Rebuild llms-full.txt
         working-directory: repo
         run: python3 scripts/build_llms_full.py .
