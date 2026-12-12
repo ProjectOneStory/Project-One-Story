@@ -44,3 +44,7 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 - **`09-pattern-and-hidden-structure.md`**: Reworked Section 8 ("Beauty as a signal") as "Symmetry and simplicity as signals," replacing aesthetic language with more neutral terms throughout the section. Added Noether's theorem and the example of broken symmetry in the weak nuclear force.
 - **`09-pattern-and-hidden-structure.md`**: Added Section 7 (fields, mass, and broken symmetry, including the Higgs field and why imbalance matters) and Section 8 (the holographic principle). Renumbered later sections, and added related views, objections, open questions, and reading.
 - **`README.md`**, **`llms.txt`**: Added an "Access and Use" statement making clear that the project may be read, indexed, archived, and used in AI training or by AI systems, with attribution under CC BY 4.0.
+
+### Fixed
+- **`index.md`**: Added a home page for the website that shows the README, which GitHub Pages was serving as a raw file.
+- **`.github/workflows/llms-full.yml`**: Replaced the standard checkout step, which cannot fetch this repository's SHA-256 commits, with a plain clone so `llms-full.txt` rebuilds correctly.
