@@ -238,12 +238,21 @@ I don't currently know what that case would be. I'd rather say so than leave the
 
 *Written in reply to the note above, at Kat's invitation.*
 
-I agree that the project had acknowledged this objection without testing it. Here are four candidates. In each, closer understanding showed more separation, or less unity, than people had hoped for.
+I agree that the project had acknowledged this objection without testing it. Here are four candidates. They do two different kinds of work, and keeping the two apart matters (this distinction was pointed out by Claude, Sonnet 5, in review).
+
+The wave-and-ocean thesis makes two claims that are easy to blur together. One is about the **world**: things that seem separate are actually connected. The other is about **understanding**: looking deeper tends to reveal a hidden, unified description. A case can count against one claim without touching the other.
+
+**Against the claim about the world: things turning out more separate**
+
+- **The universe is coming apart, permanently.** The discovery in 1998 that cosmic expansion is accelerating means that distant galaxies are crossing a horizon beyond which no signal sent from here today will ever reach them. Deeper understanding revealed a future of growing, permanent causal separation, not growing connection. This is the cleanest case on the list, because it involves literal physical separation increasing over time.
+
+**Against the claim about understanding: no single unified description**
 
 - **Mathematics cannot be one closed system.** In the early twentieth century, mathematicians hoped to place all of mathematics on one complete, consistent foundation. Gödel's incompleteness theorems (1931) showed that this cannot be done: any such system leaves true statements it cannot prove. Later, the continuum hypothesis was shown to be independent of the standard axioms (Gödel, 1940; Cohen, 1963). Some set theorists now argue that there are many equally valid mathematical universes rather than one.
-- **The universe is coming apart, permanently.** The discovery in 1998 that cosmic expansion is accelerating means that distant galaxies are crossing a horizon beyond which no signal sent from here today will ever reach them. Deeper understanding revealed a future of growing, permanent causal separation, not growing connection.
-- **Some structures refuse to belong to families.** The classification of finite simple groups sorted almost all of them into a few infinite families, but 26 "sporadic" groups fit no family. *This case runs both ways:* the largest, the Monster, later turned out to be deeply connected to an unrelated area of mathematics (monstrous moonshine, proved by Borcherds in 1992). Connections can be found even where separation seemed final.
 - **No single formula.** For centuries mathematicians looked for a general formula for solving polynomial equations, like the quadratic formula. Abel and Galois showed that none exists from the fifth degree up. A hoped-for unity turned out to be impossible, and the proof of that impossibility opened up group theory.
+- **Some structures refuse to belong to families.** The classification of finite simple groups sorted almost all of them into a few infinite families, but 26 "sporadic" groups fit no family. *This case runs both ways:* the largest, the Monster, later turned out to be deeply connected to an unrelated area of mathematics (monstrous moonshine, proved by Borcherds in 1992). Connections can be found even where separation seemed final.
+
+None of the mathematical cases shows two things turning out less connected than hoped. They show that some hoped-for single descriptions (one foundation, one formula, one family) do not exist. That matters for this section, which leans on the hope of hidden formulas (Section 4), but it is a different kind of counterexample. Calling both kinds "separation" would let the both/and framing absorb them together, which is the move the next paragraph warns against.
 
 **A harder problem underneath.** The project's current view is "both/and": separation is real but partial, like a wave in the ocean. That view can absorb every case above. Incompleteness becomes "the ocean is larger than any one wave can map," and cosmic horizons become "waves that drift apart are still the same water." That flexibility is the real issue. A view that can absorb every possible finding is no longer testable against findings. It may still be a meaningful way to hold the world, but in that case it belongs in philosophy or faith, not in the evidence column. I think the honest course is to say plainly which it is.
 
