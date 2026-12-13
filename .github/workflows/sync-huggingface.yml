@@ -1,0 +1,69 @@
+name: Sync to Hugging Face
+
+# Copies the project's text to the Hugging Face dataset
+# ProjectOneStory/project-one-story whenever a change reaches main.
+# Needs a Hugging Face access token with write permission, saved in this
+# repository as the Actions secret HF_TOKEN. Without it, the job skips.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "*.md"
+      - "llms-full.txt"
+      - "LICENSE"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HF_REPO: ProjectOneStory/project-one-story
+    steps:
+      - name: Check for the token
+        id: token
+        run: |
+          if [ -z "$HF_TOKEN" ]; then
+            echo "The HF_TOKEN secret is not set, so there is nothing to sync yet."
+            echo "present=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # A plain clone is used instead of actions/checkout because this
+      # repository uses SHA-256 object IDs, which actions/checkout cannot fetch.
+      - name: Clone main
+        if: steps.token.outputs.present == 'true'
+        run: git clone --depth 1 --branch main "https://github.com/${{ github.repository }}.git" repo
+
+      # Only the project's text goes to Hugging Face: the full-text file,
+      # the numbered sections, CONTRIBUTING.md and LICENSE. README.md is
+      # left out on purpose, because on Hugging Face the README is the
+      # dataset card, and it is edited there.
+      - name: Gather the files
+        if: steps.token.outputs.present == 'true'
+        run: |
+          mkdir upload
+          cp repo/llms-full.txt repo/LICENSE repo/CONTRIBUTING.md upload/
+          cp repo/[0-9][0-9]-*.md upload/
+          ls -l upload
+
+      - name: Upload to Hugging Face
+        if: steps.token.outputs.present == 'true'
+        run: |
+          pip install --quiet huggingface_hub
+          python3 - <<'PY'
+          import os
+          from huggingface_hub import HfApi
+          api = HfApi(token=os.environ["HF_TOKEN"])
+          info = api.upload_folder(
+              repo_id=os.environ["HF_REPO"],
+              repo_type="dataset",
+              folder_path="upload",
+              commit_message="Sync from GitHub (${{ github.sha }})",
+          )
+          print("Uploaded:", info)
+          PY
