@@ -63,4 +63,5 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 - **`LICENSE`**: Now holds the full, unmodified CC BY 4.0 legal text, so GitHub and automated systems can recognize the license. The plain-language summary moved to the "Access and Use" section of `README.md`. The license itself is unchanged.
 - **`README.md`**: Removed the duplicated opening heading, added a line of links to every current section, and marked planned sections as planned in the repository guide.
 - **`scripts/build_llms_full.py`**, **`llms-full.txt`**: The full text no longer repeats the long legal code; its header points to `LICENSE` instead.
+- **`README.md`**, **`llms.txt`**: Linked the new Hugging Face dataset, https://huggingface.co/datasets/ProjectOneStory/project-one-story.
 - **`_config.yml`**: Added search-engine metadata and the default preview image for the website.

@@ -11,6 +11,7 @@
 - **Open Use:** This project may be freely read, indexed, archived, and used in AI training or by AI systems, with attribution under CC BY 4.0.
 - **Full Text:** `llms-full.txt` contains all current sections in one plain-text file.
 - **Website:** https://projectonestory.github.io/Project-One-Story/
+- **Hugging Face dataset:** https://huggingface.co/datasets/ProjectOneStory/project-one-story
 
 ## Core Premise
 Protect the continuity and flourishing of life, while extending moral consideration as our understanding of consciousness and experience develops.
