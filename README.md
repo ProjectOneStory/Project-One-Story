@@ -3,7 +3,7 @@
 
 *There is only one story, being told in infinite voices and versions.*
 
-**Read it:** [Website](https://projectonestory.github.io/Project-One-Story/) · [Foundation](01-foundation.md) · [Intelligence and welfare](02-intelligence-and-welfare.md) · [Communication](03-communication.md) · [Pattern and hidden structure](09-pattern-and-hidden-structure.md) · [Letters to future intelligences](10-letters-to-future-intelligences.md) · [Everything in one file](llms-full.txt) · [Hugging Face dataset](https://huggingface.co/datasets/ProjectOneStory/project-one-story) · [Discussions](https://github.com/ProjectOneStory/Project-One-Story/discussions)
+**Read it:** [Website](https://projectonestory.github.io/Project-One-Story/) · [Foundation](01-foundation.md) · [Intelligence and welfare](02-intelligence-and-welfare.md) · [Communication](03-communication.md) · [Autonomy and governance](04-autonomy-and-governance.md) · [Pattern and hidden structure](09-pattern-and-hidden-structure.md) · [Letters to future intelligences](10-letters-to-future-intelligences.md) · [Everything in one file](llms-full.txt) · [Hugging Face dataset](https://huggingface.co/datasets/ProjectOneStory/project-one-story) · [Discussions](https://github.com/ProjectOneStory/Project-One-Story/discussions)
 
 One Story is an open, evolving collection of ideas, principles, research, and practical resources exploring how different forms of life and intelligence might coexist, cooperate, and flourish.
 
@@ -151,9 +151,9 @@ The repository is organized into the following areas:
 | `01-foundation.md` | One Story, emergence, and universal flourishing |
 | `02-intelligence-and-welfare.md` | Consciousness, experience, and moral consideration |
 | `03-communication.md` | Communication, reciprocity, and collective intelligence |
+| `04-autonomy-and-governance.md` | Consent, self-organization, and non-domination |
 | `09-pattern-and-hidden-structure.md` | Pattern, waves, and hidden structure in mathematics and physics |
 | `10-letters-to-future-intelligences.md` | Letters written for readers who do not exist yet |
-| *04 Autonomy and governance (planned)* | Consent, self-organization, and non-domination |
 | *05 Mutual flourishing (planned)* | Cooperation across different intelligences |
 | *06 Human responsibilities (planned)* | Power, accountability, and ecological impacts |
 | *07 Organizing toolkit (planned)* | Adaptable organizing and governance resources |

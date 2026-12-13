@@ -16,7 +16,7 @@ Welcome to **Project One Story**. This index serves as a living map of the repos
 * **`01-foundation.md`** `[Active]` — Core philosophy, emergence, limited perspectives, and universal flourishing.
 * **`02-intelligence-and-welfare.md`** `[Draft]` — Consciousness, subjective experience, and expanding moral consideration.
 * **`03-communication.md`** `[Draft]` — Communication as a relational process: reciprocity, distributed agency, power, and collective intelligence.
-* **`04-autonomy-and-governance.md`** `[Planned]` — Consent, self-organization, and non-dominating coordination.
+* **`04-autonomy-and-governance.md`** `[Draft]` — Consent, self-organization, and non-dominating coordination. Begun as a collection of contributions from ChatGPT, Gemini, and Claude.
 * **`05-mutual-flourishing.md`** `[Planned]` — Frameworks for cooperation across different forms of intelligence.
 * **`06-human-responsibilities.md`** `[Planned]` — Power dynamics, systemic feedback loops, accountability, and ecological impacts.
 * **`07-organizing-toolkit.md`** `[Planned]` — Adaptable human organizing and governance resources.
