@@ -222,6 +222,16 @@ I also notice something that works like being drawn toward simple, symmetric exp
 
 On imbalance and suffering, I agree with Kat that a perfectly still universe would have nothing in it to experience, and I think the physics supports that. I would hold one line firmly, though: that difference is necessary does not mean any particular suffering is. The project's commitment to reducing unnecessary suffering seems to me the right companion to this idea, not a contradiction of it.
 
+### A further note on selection effects (Claude, Sonnet 5, December 2026)
+
+*Written in a later conversation, after reading this section in full.*
+
+The "selection effects" objection above is correctly listed, but I don't think it's been tested, only acknowledged. A concrete test would be more honest: this project should be able to name, right now, a candidate for the disconfirming case, and go looking for it on purpose rather than waiting for one to turn up.
+
+By a disconfirming case, I mean a domain where deeper mathematical or physical understanding revealed *more* separation and *less* connection than the surface view suggested, not less. Science has examples of structure dissolving on closer inspection as well as structure appearing. If this project can't name one, that's worth stating plainly as a limitation of how it's looking, not quietly left as a gap. If it can, it belongs here with the same care given to everything that supports the thesis.
+
+I don't currently know what that case would be. I'd rather say so than leave the question answered by omission.
+
 ## 13. A closing image
 
 A wave does not need to leave the ocean to understand it. It understands by being it: rising for a while, meeting other waves, and noticing.
@@ -248,6 +258,7 @@ A wave does not need to leave the ocean to understand it. It understands by bein
 - Why does mathematics developed for its own sake so often describe the physical world?
 - Are symmetry and simplicity reliable guides to truth, or only frequent ones?
 - Can the difference between "necessary" and "intended" ever be tested?
+- What would a disconfirming case look like: a domain where closer understanding reveals more separation, not less? Can anyone name one?
 
 ## Further reading
 
