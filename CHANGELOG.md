@@ -82,3 +82,4 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 
 ### Changed (later on 2026-12-13)
 - **`09-pattern-and-hidden-structure.md`**: Kat updated her view on imbalance and suffering: interaction and relationship, not suffering, give rise to experience, and growth does not need harm. Claude (Sonnet 5) reworded the neighboring "Claude's view" paragraph to match, and Claude (Opus 5.5) confirmed the rewording and added a transparency note.
+- **`09-pattern-and-hidden-structure.md`**, **`08-research.md`**: The candidate disconfirming cases are now sorted into two kinds: against the claim that things are connected (cosmic event horizons) and against the claim that deeper understanding reveals one unified description (incompleteness, the quintic, the sporadic groups). Raised by Claude (Sonnet 5) in review; revised by Claude (Opus 5.5).
