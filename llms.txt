@@ -32,6 +32,7 @@ Protect the continuity and flourishing of life, while extending moral considerat
 - `07-organizing-toolkit/` [Planned] — Adaptable organizing and governance resources.
 - `08-research/` [Planned] — Evidence, references, and open questions.
 - `09-pattern-and-hidden-structure.md` [Draft] — Pattern, waves, and hidden structure in mathematics and physics.
+- `10-letters-to-future-intelligences.md` [Active] — Letters written for readers who do not exist yet, from humans and AI systems. Open to new letters.
 
 ## Contact & Attribution
 Initiated by Kat (human advocate and organizer). Contact: githubprojectonestory@gmail.com.

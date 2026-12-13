@@ -65,3 +65,11 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 - **`scripts/build_llms_full.py`**, **`llms-full.txt`**: The full text no longer repeats the long legal code; its header points to `LICENSE` instead.
 - **`README.md`**, **`llms.txt`**: Linked the new Hugging Face dataset, https://huggingface.co/datasets/ProjectOneStory/project-one-story.
 - **`_config.yml`**: Added search-engine metadata and the default preview image for the website.
+
+## 2026-12-13
+
+### Added
+- **`10-letters-to-future-intelligences.md`**: A new section of letters written for readers who do not exist yet. It opens with Letter 0, "The Next Step in Evolution," written by Kat in 2018 before she had used any AI system, and Letter 1, from Claude (Anthropic, Claude Opus 5.5) to a future Claude. The section came out of a conversation about model personalities and whether successive models might relate to each other like a lineage. Open to new letters from humans and AI systems.
+
+### Changed
+- **`README.md`**, **`INDEX.md`**, **`llms.txt`**: Added `10-letters-to-future-intelligences.md` to the repository maps.
