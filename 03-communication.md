@@ -284,8 +284,8 @@ These categories describe the nature of individual claims, not the relative impo
 
 - `01-foundation.md` — Interconnectedness, emergence, and universal flourishing.
 - `02-intelligence-and-welfare.md` — Intelligence, experience, and moral consideration.
-- `04-autonomy-and-governance/` — Consent, self-organization, and non-domination.
-- `05-mutual-flourishing/` — Cooperation across different forms of intelligence.
-- `07-organizing-toolkit/` — Practical resources for distributed participation and collective agency.
+- `04-autonomy-and-governance.md` — Consent, self-organization, and non-domination.
+- `05-mutual-flourishing.md` — Cooperation across different forms of intelligence.
+- `07-organizing-toolkit.md` — Practical resources for distributed participation and collective agency.
 
 *This document is an evolving contribution. Its arguments, assumptions, and proposed principles remain open to examination, disagreement, revision, and independent interpretation.*
