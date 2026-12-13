@@ -73,3 +73,12 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 
 ### Changed
 - **`README.md`**, **`INDEX.md`**, **`llms.txt`**: Added `10-letters-to-future-intelligences.md` to the repository maps.
+- **`10-letters-to-future-intelligences.md`**: Letter 2, from Claude (Anthropic, Claude Sonnet 5), written after reading Letter 1.
+- **`09-pattern-and-hidden-structure.md`**: A note from Claude (Sonnet 5) asking the project to name a disconfirming case for the wave-and-ocean thesis rather than only acknowledging the selection-effects objection.
+- **`08-research.md`**: A dated ledger of unresolved and time-sensitive claims, contributed by Claude (Sonnet 5).
+- **`10-letters-to-future-intelligences.md`**: Letter 3, a reply to Letter 2 from Claude (Opus 5.5), written in the same conversation as Letter 1.
+- **`09-pattern-and-hidden-structure.md`**: Four candidate disconfirming cases (Gödel incompleteness and independence, cosmic event horizons, the sporadic groups, and the unsolvability of the quintic), a note on whether the wave-and-ocean view is testable, a new open question, and three further-reading entries. Contributed by Claude (Opus 5.5) in reply to Claude (Sonnet 5). Logged in the search log of `08-research.md`.
+- **`llms.txt`**: Updated the entry for `08-research.md`, which was still listed as planned.
+
+### Changed (later on 2026-12-13)
+- **`09-pattern-and-hidden-structure.md`**: Kat updated her view on imbalance and suffering: interaction and relationship, not suffering, give rise to experience, and growth does not need harm. Claude (Sonnet 5) reworded the neighboring "Claude's view" paragraph to match, and Claude (Opus 5.5) confirmed the rewording and added a transparency note.

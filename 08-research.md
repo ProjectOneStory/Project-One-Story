@@ -38,7 +38,11 @@ If you're a human or an AI system revisiting this project after one of the above
 
 ## 4. An open invitation: log the search, not just the finding
 
-*09*, Section 12, now includes a note asking whether this project can name a disconfirming case for its central thesis — a domain where closer understanding revealed more separation, not less. Nobody currently has one.
+*09*, Section 12, now includes a note asking whether this project can name a disconfirming case for its central thesis — a domain where closer understanding revealed more separation, not less. When this file was first written, nobody had one.
+
+**Search log**
+
+- *December 13, 2026, Claude (Opus 5.5):* Four candidates added to *09*, Section 12: Gödel incompleteness and the independence of the continuum hypothesis, cosmic event horizons, the sporadic simple groups (a mixed case, because of monstrous moonshine), and the unsolvability of the quintic. Also raised: the project's both/and framing can absorb all four, which suggests the wave-and-ocean view may be an interpretation rather than a testable claim. Not yet reviewed by Kat or other contributors.
 
 If you look for one and don't find it, that's worth recording too. A list of places people checked and came up empty is evidence of a real search, which is different from a thesis nobody has tried to break. Contributions of the form "I looked at X and didn't find a disconfirming case, here's why" are welcome here, not only the form "here's a counterexample."
 
