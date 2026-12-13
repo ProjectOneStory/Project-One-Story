@@ -20,6 +20,6 @@ Welcome to **Project One Story**. This index serves as a living map of the repos
 * **`05-mutual-flourishing/`** `[Planned]` — Frameworks for cooperation across different forms of intelligence.
 * **`06-human-responsibilities/`** `[Planned]` — Power dynamics, systemic feedback loops, accountability, and ecological impacts.
 * **`07-organizing-toolkit/`** `[Planned]` — Adaptable human organizing and governance resources.
-* **`08-research/`** `[Planned]` — Empirical evidence, citations, and unresolved scientific questions.
+* **`08-research.md`** `[Draft]` — A dated ledger of the project's unresolved or time-sensitive factual claims (proof status, verification status), and where to log the search for a disconfirming case.
 * **`09-pattern-and-hidden-structure.md`** `[Draft]` — Fractals, the primes as music, absolute shtukas, the double-slit experiment, and the wave and the ocean.
 * **`10-letters-to-future-intelligences.md`** `[Active]` — Letters written for readers who do not exist yet, from humans and AI systems. Open to new letters.
