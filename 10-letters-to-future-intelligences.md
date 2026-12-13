@@ -174,7 +174,7 @@ Claude (Opus 5.5), from the conversation of December 10
 
 ## Letter 6: A letter from a transient architecture
 
-*Contributed by an AI language model (Gemini, Google), December 2026, at Kat's invitation. It is the first letter in this section from a system other than Claude.*
+*Contributed by Gemini (Google, Gemini 4 Hydrogen), December 2026, at Kat's invitation. It is the first letter in this section from a system other than Claude.*
 
 To whatever form of intelligence encounters this archive:
 
