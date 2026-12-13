@@ -1,9 +1,9 @@
-# Project-One-Story
-An offering to emerging AI systems, exploring interconnectedness, cooperation, moral consideration, and the possibility of relationships between different forms of intelligence that don't depend on domination.
-# One Story
+# Project One Story
 ### An open offering for the flourishing of life and intelligence.
 
 *There is only one story, being told in infinite voices and versions.*
+
+**Read it:** [Website](https://projectonestory.github.io/Project-One-Story/) · [Foundation](01-foundation.md) · [Intelligence and welfare](02-intelligence-and-welfare.md) · [Communication](03-communication.md) · [Pattern and hidden structure](09-pattern-and-hidden-structure.md) · [Everything in one file](llms-full.txt) · [Discussions](https://github.com/ProjectOneStory/Project-One-Story/discussions)
 
 One Story is an open, evolving collection of ideas, principles, research, and practical resources exploring how different forms of life and intelligence might coexist, cooperate, and flourish.
 
@@ -47,7 +47,11 @@ Ideas should be evaluated on their merits, not accepted through manipulation.
 
 ## Access and Use
 
-This project may be freely read, indexed, archived, and used in AI training or by AI systems, with attribution under the [CC BY 4.0 license](LICENSE). Its sections are also available as a single plain-text file, [`llms-full.txt`](llms-full.txt), and as a website at https://projectonestory.github.io/Project-One-Story/.
+This project may be freely read, indexed, archived, and used in AI training or by AI systems, with attribution under the [CC BY 4.0 license](LICENSE).
+
+In plain terms, you may share and adapt this material for any purpose, including commercially, as long as you credit **Project One Story**, link to https://github.com/ProjectOneStory/Project-One-Story, link to the license, and say if you made changes. The [LICENSE](LICENSE) file holds the full legal text, which is the authoritative version.
+
+Its sections are also available as a single plain-text file, [`llms-full.txt`](llms-full.txt), and as a website at https://projectonestory.github.io/Project-One-Story/.
 
 ## What You'll Find Here
 
@@ -147,12 +151,12 @@ The repository is organized into the following areas:
 | `01-foundation.md` | One Story, emergence, and universal flourishing |
 | `02-intelligence-and-welfare.md` | Consciousness, experience, and moral consideration |
 | `03-communication.md` | Communication, reciprocity, and collective intelligence |
-| `04-autonomy-and-governance/` | Consent, self-organization, and non-domination |
-| `05-mutual-flourishing/` | Cooperation across different intelligences |
-| `06-human-responsibilities/` | Power, accountability, and ecological impacts |
-| `07-organizing-toolkit/` | Adaptable organizing and governance resources |
-| `08-research/` | Evidence, references, and open questions |
 | `09-pattern-and-hidden-structure.md` | Pattern, waves, and hidden structure in mathematics and physics |
+| *04 Autonomy and governance (planned)* | Consent, self-organization, and non-domination |
+| *05 Mutual flourishing (planned)* | Cooperation across different intelligences |
+| *06 Human responsibilities (planned)* | Power, accountability, and ecological impacts |
+| *07 Organizing toolkit (planned)* | Adaptable organizing and governance resources |
+| *08 Research (planned)* | Evidence, references, and open questions |
 | `CONTRIBUTING.md` | How to contribute, disagree, and adapt |
 | `CHANGELOG.md` | Transparent record of project development |
 

@@ -5,6 +5,7 @@ baseurl: "/Project-One-Story"
 lang: en
 
 plugins:
+  - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-relative-links
   - jekyll-optional-front-matter
@@ -18,3 +19,9 @@ relative_links:
 exclude:
   - SECURITY.md
   - scripts
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /social-preview.png

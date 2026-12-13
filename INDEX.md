@@ -10,6 +10,7 @@ Welcome to **Project One Story**. This index serves as a living map of the repos
 * **`CONTRIBUTING.md`** `[Active]` — Guidelines for participating, critiquing, adapting, or disagreeing.
 * **`INDEX.md`** `[Active]` — Repository map and current status tracker.
 * **`CHANGELOG.md`** `[Active]` — Transparent record of repository updates and revisions.
+* **`CITATION.cff`** `[Active]` — How to cite the project.
 
 ## Thematic Directories
 * **`01-foundation.md`** `[Active]` — Core philosophy, emergence, limited perspectives, and universal flourishing.
