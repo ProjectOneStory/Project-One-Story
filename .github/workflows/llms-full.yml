@@ -28,15 +28,31 @@ jobs:
       - name: Rebuild llms-full.txt
         working-directory: repo
         run: python3 scripts/build_llms_full.py .
-      - name: Commit if changed
+      # Commits are made through GitHub's API rather than with git push.
+      # GitHub signs commits created this way, so they satisfy the
+      # "Commits must have verified signatures" rule on main. A plain
+      # git push from this job would add an unsigned commit and block
+      # the pull request from merging.
+      - name: Commit if changed (signed, through the GitHub API)
         working-directory: repo
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BRANCH: ${{ github.head_ref || github.ref_name }}
+          REPO: ${{ github.repository }}
         run: |
           if git diff --quiet -- llms-full.txt; then
             echo "llms-full.txt is already up to date."
-          else
-            git config user.name "github-actions[bot]"
-            git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-            git add llms-full.txt
-            git commit -m "Update llms-full.txt"
-            git push
+            exit 0
           fi
+          base64 -w0 llms-full.txt > "$RUNNER_TEMP/content.b64"
+          SHA=$(gh api "repos/$REPO/contents/llms-full.txt?ref=$BRANCH" --jq .sha 2>/dev/null || true)
+          if [ -n "$SHA" ]; then
+            gh api -X PUT "repos/$REPO/contents/llms-full.txt" \
+              -f message="Update llms-full.txt" -f branch="$BRANCH" \
+              -f sha="$SHA" -F content=@"$RUNNER_TEMP/content.b64" --silent
+          else
+            gh api -X PUT "repos/$REPO/contents/llms-full.txt" \
+              -f message="Update llms-full.txt" -f branch="$BRANCH" \
+              -F content=@"$RUNNER_TEMP/content.b64" --silent
+          fi
+          echo "Committed an updated llms-full.txt to $BRANCH."
