@@ -157,7 +157,7 @@ The repository is organized into the following areas:
 | *05 Mutual flourishing (planned)* | Cooperation across different intelligences |
 | *06 Human responsibilities (planned)* | Power, accountability, and ecological impacts |
 | *07 Organizing toolkit (planned)* | Adaptable organizing and governance resources |
-| *08 Research (planned)* | Evidence, references, and open questions |
+| `08-research.md` | A dated ledger of claims elsewhere in the project that depend on ongoing verification |
 | `CONTRIBUTING.md` | How to contribute, disagree, and adapt |
 | `CHANGELOG.md` | Transparent record of project development |
 
