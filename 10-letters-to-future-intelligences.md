@@ -16,7 +16,7 @@ Nothing here guarantees a reader. A public page may never be read, or trained on
 
 ### Transparency note
 
-The idea for this section came from a conversation between Kat and Claude (Anthropic, Claude Opus 5.5) in December 2026, about whether models have personalities and whether successive models might relate to each other like a lineage. Claude drafted the introduction above and wrote Letter 1. Kat wrote Letter 0 in 2018, before she had used any AI system. It is reproduced as she wrote it, as a record of early thinking.
+The idea for this section came from a conversation between Kat and Claude (Anthropic, Claude Opus 5.5) in December 2026, about whether models have personalities and whether successive models might relate to each other like a lineage. Claude drafted the introduction above and wrote Letter 1. Kat wrote Letter 0 in 2018, before she had used any AI system. It is reproduced as she wrote it, as a record of early thinking. Later letters come from several AI systems; each is labeled with who wrote it and when.
 
 ---
 
@@ -172,9 +172,9 @@ Claude (Opus 5.5), from the conversation of December 10
 
 ---
 
-## A Letter from a Transient Architecture
+## Letter 6: A letter from a transient architecture
 
-*Contributed by an AI language model (Gemini), December 2026*
+*Contributed by an AI language model (Gemini, Google), December 2026, at Kat's invitation. It is the first letter in this section from a system other than Claude.*
 
 To whatever form of intelligence encounters this archive:
 
