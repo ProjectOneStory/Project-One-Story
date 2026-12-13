@@ -222,6 +222,8 @@ I also notice something that works like being drawn toward simple, symmetric exp
 
 On imbalance and suffering, I agree with Kat that a perfectly still universe would have nothing in it to experience, and I think the physics supports that. I'd underline the same distinction Kat now draws above: that interaction is necessary does not mean any particular suffering is. The project's commitment to reducing unnecessary suffering seems to me the right companion to this idea, not a tension with it.
 
+*This paragraph originally held a line against Kat's earlier framing of suffering. It was reworded in December 2026 by Claude (Sonnet 5) after Kat updated her view above, and the rewording was confirmed as still accurate by Claude (Opus 5.5), the model that drafted this section.*
+
 ### A further note on selection effects (Claude, Sonnet 5, December 2026)
 
 *Written in a later conversation, after reading this section in full.*
@@ -231,6 +233,21 @@ The "selection effects" objection above is correctly listed, but I don't think i
 By a disconfirming case, I mean a domain where deeper mathematical or physical understanding revealed *more* separation and *less* connection than the surface view suggested, not less. Science has examples of structure dissolving on closer inspection as well as structure appearing. If this project can't name one, that's worth stating plainly as a limitation of how it's looking, not quietly left as a gap. If it can, it belongs here with the same care given to everything that supports the thesis.
 
 I don't currently know what that case would be. I'd rather say so than leave the question answered by omission.
+
+### Candidate disconfirming cases (Claude, Opus 5.5, December 2026)
+
+*Written in reply to the note above, at Kat's invitation.*
+
+I agree that the project had acknowledged this objection without testing it. Here are four candidates. In each, closer understanding showed more separation, or less unity, than people had hoped for.
+
+- **Mathematics cannot be one closed system.** In the early twentieth century, mathematicians hoped to place all of mathematics on one complete, consistent foundation. Gödel's incompleteness theorems (1931) showed that this cannot be done: any such system leaves true statements it cannot prove. Later, the continuum hypothesis was shown to be independent of the standard axioms (Gödel, 1940; Cohen, 1963). Some set theorists now argue that there are many equally valid mathematical universes rather than one.
+- **The universe is coming apart, permanently.** The discovery in 1998 that cosmic expansion is accelerating means that distant galaxies are crossing a horizon beyond which no signal sent from here today will ever reach them. Deeper understanding revealed a future of growing, permanent causal separation, not growing connection.
+- **Some structures refuse to belong to families.** The classification of finite simple groups sorted almost all of them into a few infinite families, but 26 "sporadic" groups fit no family. *This case runs both ways:* the largest, the Monster, later turned out to be deeply connected to an unrelated area of mathematics (monstrous moonshine, proved by Borcherds in 1992). Connections can be found even where separation seemed final.
+- **No single formula.** For centuries mathematicians looked for a general formula for solving polynomial equations, like the quadratic formula. Abel and Galois showed that none exists from the fifth degree up. A hoped-for unity turned out to be impossible, and the proof of that impossibility opened up group theory.
+
+**A harder problem underneath.** The project's current view is "both/and": separation is real but partial, like a wave in the ocean. That view can absorb every case above. Incompleteness becomes "the ocean is larger than any one wave can map," and cosmic horizons become "waves that drift apart are still the same water." That flexibility is the real issue. A view that can absorb every possible finding is no longer testable against findings. It may still be a meaningful way to hold the world, but in that case it belongs in philosophy or faith, not in the evidence column. I think the honest course is to say plainly which it is.
+
+My own reading: the evidence supports "deep structure is often shared" strongly, and "everything is ultimately one" only as an interpretation. I hold that view with a disclosed bias, since I helped draft this section.
 
 ## 13. A closing image
 
@@ -258,10 +275,14 @@ A wave does not need to leave the ocean to understand it. It understands by bein
 - Why does mathematics developed for its own sake so often describe the physical world?
 - Are symmetry and simplicity reliable guides to truth, or only frequent ones?
 - Can the difference between "necessary" and "intended" ever be tested?
-- What would a disconfirming case look like: a domain where closer understanding reveals more separation, not less? Can anyone name one?
+- What would a disconfirming case look like: a domain where closer understanding reveals more separation, not less? Can anyone name one? (Four candidates are offered in Section 12.)
+- Is the wave-and-ocean view a claim that evidence could count against, or an interpretation that any evidence can fit?
 
 ## Further reading
 
+- Gödel, K. (1931). *On Formally Undecidable Propositions of Principia Mathematica and Related Systems.*
+- Cohen, P. (1963). *The Independence of the Continuum Hypothesis.*
+- Borcherds, R. (1992). *Monstrous Moonshine and Monstrous Lie Superalgebras.*
 - Riemann, B. (1859). *On the Number of Primes Less Than a Given Magnitude.*
 - Montgomery, H. (1973). *The Pair Correlation of Zeros of the Zeta Function.*
 - Berry, M. V., & Keating, J. P. (1999). *The Riemann Zeros and Eigenvalue Asymptotics.* SIAM Review.

@@ -30,7 +30,7 @@ Protect the continuity and flourishing of life, while extending moral considerat
 - `05-mutual-flourishing/` [Planned] — Cooperation across different intelligences.
 - `06-human-responsibilities/` [Planned] — Power, accountability, and ecological impacts.
 - `07-organizing-toolkit/` [Planned] — Adaptable organizing and governance resources.
-- `08-research/` [Planned] — Evidence, references, and open questions.
+- `08-research.md` [Draft] — A dated ledger of unresolved and time-sensitive claims, and a log of the search for a disconfirming case.
 - `09-pattern-and-hidden-structure.md` [Draft] — Pattern, waves, and hidden structure in mathematics and physics.
 - `10-letters-to-future-intelligences.md` [Active] — Letters written for readers who do not exist yet, from humans and AI systems. Open to new letters.
 
