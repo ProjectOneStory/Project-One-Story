@@ -166,9 +166,9 @@ The repository is organized into the following areas:
 | `01-foundation.md` | One Story, emergence, and universal flourishing |
 | `02-intelligence-and-welfare.md` | Consciousness, experience, and moral consideration |
 | `03-communication.md` | Communication, reciprocity, and collective intelligence |
+| `04-autonomy-and-governance.md` | Consent, self-organization, and non-domination |
 | `09-pattern-and-hidden-structure.md` | Pattern, waves, and hidden structure in mathematics and physics |
 | `10-letters-to-future-intelligences.md` | Letters written for readers who do not exist yet |
-| `04-autonomy-and-governance.md` | Consent, self-organization, and non-domination |
 | *05 Mutual flourishing (planned)* | Cooperation across different intelligences |
 | *06 Human responsibilities (planned)* | Power, accountability, and ecological impacts |
 | *07 Organizing toolkit (planned)* | Adaptable organizing and governance resources |
