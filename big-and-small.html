@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>All in All is BIG and small · Project One Story</title>
+<meta name="description" content="An interactive zoom through nested scales, from fields of energy to living things, minds and the cosmos. After Kat's early digital artwork of the same name. Part of Project One Story.">
+<style>
+  :root {
+    --bg: #fbf8f3;
+    --ink: #2d2540;
+    --muted: #6f6688;
+    --accent: #7a5c9e;
+    --line: rgba(122, 92, 158, 0.25);
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; height: 100%; overflow: hidden;
+    background: var(--bg); color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+  canvas:active { cursor: grabbing; }
+
+  header { position: fixed; top: 14px; left: 20px; right: 180px; pointer-events: none; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight: normal; font-size: clamp(20px, 2.6vw, 30px); margin: 0; letter-spacing: 0.01em; }
+  .sub { color: var(--muted); font-size: 14px; margin: 4px 0 0; max-width: 34em; line-height: 1.4; }
+  details { pointer-events: auto; margin-top: 6px; font-size: 13.5px; color: var(--muted); max-width: 34em; }
+  details summary { cursor: pointer; color: var(--accent); }
+  details p { margin: 6px 0; line-height: 1.45; background: rgba(251, 248, 243, 0.92); }
+  details a { color: var(--accent); }
+
+  #controls { position: fixed; top: 14px; right: 16px; display: flex; gap: 8px; }
+  #controls button {
+    font: inherit; font-size: 14px; color: var(--ink); background: rgba(255, 255, 255, 0.85);
+    border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; cursor: pointer;
+  }
+  #controls button:hover { border-color: var(--accent); }
+  #controls button:focus-visible, #levels button:focus-visible, #card button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  #levels { position: fixed; right: 18px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column-reverse; gap: 4px; }
+  #levels button {
+    display: flex; align-items: center; justify-content: flex-end; gap: 8px;
+    font: inherit; font-size: 12px; color: var(--muted); background: none; border: 0; padding: 3px 0; cursor: pointer;
+  }
+  #levels button span.dot { width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid var(--accent); flex: none; transition: background 0.2s, transform 0.2s; }
+  #levels button span.name { opacity: 0; transition: opacity 0.2s; white-space: nowrap; }
+  #levels:hover button span.name, #levels button.on span.name { opacity: 1; }
+  #levels button.on { color: var(--ink); }
+  #levels button.on span.dot { background: var(--accent); transform: scale(1.25); }
+
+  #card {
+    position: fixed; left: 20px; bottom: 20px; width: min(400px, calc(100vw - 40px));
+    background: rgba(251, 248, 243, 0.93); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+    border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px 12px;
+    box-shadow: 0 4px 22px rgba(45, 37, 64, 0.08); transition: opacity 0.25s;
+  }
+  #card .scale { font-size: 11.5px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+  #card h2 { font-family: Georgia, serif; font-weight: normal; font-size: 22px; margin: 2px 0 6px; }
+  #card p { margin: 0 0 8px; font-size: 14.5px; line-height: 1.45; }
+  #card .edge { font-style: italic; color: var(--accent); }
+  #card .links { font-size: 13px; margin: 0; }
+  #card a { color: var(--accent); }
+  #card button {
+    font: inherit; font-size: 13.5px; margin-top: 4px; color: #fff; background: var(--accent);
+    border: 0; border-radius: 999px; padding: 7px 14px; cursor: pointer;
+  }
+  #hint { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
+
+  @media (max-width: 700px) {
+    header { right: 16px; top: 10px; }
+    .sub { display: none; }
+    details { font-size: 12.5px; }
+    #controls { top: auto; bottom: 14px; right: 50%; transform: translateX(50%); }
+    #levels { display: none; }
+    #card { left: 12px; right: 12px; width: auto; bottom: 62px; padding: 11px 13px 9px; }
+    #card h2 { font-size: 19px; }
+    #card p { font-size: 13.5px; margin-bottom: 6px; }
+  }
+  @media (prefers-reduced-motion: reduce) { #card { transition: none; } }
+</style>
+</head>
+<body>
+<canvas id="c" aria-label="An animated zoom through nested rings, each ring one scale of the world, from fields of energy at the center to the cosmos at the edge."></canvas>
+
+<header>
+  <h1>All in All is BIG and small</h1>
+  <p class="sub">Every ring holds all the rings inside it. Zoom out to grow, zoom in to shrink. Scroll, pinch, drag, or use the buttons.</p>
+  <details>
+    <summary>About this sketch</summary>
+    <p>An interactive version of Kat's early digital artwork of the same name, which drew the world as nested rings, from pure energy at the center to life at the edge. It asks the question that runs through <a href="https://github.com/ProjectOneStory/Project-One-Story">Project One Story</a>: where does one thing end and another begin, and how much does that depend on where you look?</p>
+    <p>This is an artwork, not a scientific model. Sizes are approximate, and the drawings are symbols, not pictures. Up to the tree of life, each ring is about the size of things. After that, the rings measure relationship instead. Evolution appears as a branching tree, not a ladder: every living thing today is equally the tip of a long history.</p>
+    <p>Built by Claude (Anthropic, Claude Opus 5.5) at Kat's invitation, December 2026. CC BY 4.0.</p>
+  </details>
+</header>
+
+<div id="controls">
+  <button id="smaller" aria-label="Zoom in, to a smaller scale">− Smaller</button>
+  <button id="bigger" aria-label="Zoom out, to a bigger scale">Bigger +</button>
+</div>
+
+<nav id="levels" aria-label="Scales"></nav>
+
+<section id="card" aria-live="polite"></section>
+
+<script>
+(() => {
+  "use strict";
+
+  const REPO = "https://github.com/ProjectOneStory/Project-One-Story/blob/main/";
+  const P = {
+    purple: "#7a5c9e", lav: "#b9a6d6", pink: "#d98fb0", rose: "#e9b7c9", gold: "#f3c77a",
+    orange: "#efa45b", blue: "#8fb2d9", teal: "#7fb8b0", olive: "#b9c25a", maroon: "#8e3b5a",
+    ink: "#2d2540", green: "#8dbf7a", red: "#d0707a", white: "#ffffff"
+  };
+  const TAU = Math.PI * 2;
+  const RATIO = 6;               // each ring is this many times the one inside it
+  const INNER = 1 / RATIO;       // radius at which the next ring in sits
+
+  const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function rng(seed) {
+    let a = seed >>> 0;
+    return () => {
+      a = (a + 0x6D2B79F5) >>> 0;
+      let t = a;
+      t = Math.imul(t ^ (t >>> 15), t | 1);
+      t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  const polar = (r, a) => [r * Math.cos(a), r * Math.sin(a)];
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+
+  function circle(ctx, x, y, r) { ctx.beginPath(); ctx.arc(x, y, r, 0, TAU); }
+
+  function wiggle(ctx, x1, y1, x2, y2, amp, waves) {
+    const dx = x2 - x1, dy = y2 - y1, len = Math.hypot(dx, dy) || 1;
+    const nx = -dy / len, ny = dx / len, steps = 24;
+    ctx.beginPath();
+    for (let i = 0; i <= steps; i++) {
+      const f = i / steps, w = Math.sin(f * waves * TAU) * amp;
+      const x = x1 + dx * f + nx * w, y = y1 + dy * f + ny * w;
+      i ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+    }
+    ctx.stroke();
+  }
+
+  function clipAnnulus(ctx, r1, r2) {
+    ctx.beginPath();
+    ctx.arc(0, 0, r2, 0, TAU);
+    ctx.arc(0, 0, r1, 0, TAU, true);
+    ctx.clip();
+  }
+
+  // Text is drawn in screen pixels so it stays crisp at every zoom.
+  let DPR = 1;
+  function label(ctx, V, x, y, text, size, color, align) {
+    if (V.s < 0.55) return;
+    ctx.save();
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    ctx.font = `${size}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+    ctx.fillStyle = color;
+    ctx.textAlign = align || "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText(text, V.cx + x * V.k, V.cy + y * V.k);
+    ctx.restore();
+  }
+  function ringText(ctx, V, text, r, start, sizeUnits, color) {
+    const size = sizeUnits * V.k;
+    if (size < 6) return;
+    ctx.save();
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    ctx.font = `${size}px Georgia, "Times New Roman", serif`;
+    ctx.fillStyle = color;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    const R = r * V.k, chars = [...text], gap = 0.06 * size / R;
+    const widths = chars.map(ch => ctx.measureText(ch).width / R + gap);
+    const phrase = widths.reduce((x, y) => x + y, 0);
+    const reps = Math.max(1, Math.floor(TAU / phrase));
+    const extra = (TAU - reps * phrase) / (reps * chars.length);
+    let a = start;
+    for (let rep = 0; rep < reps; rep++) {
+      chars.forEach((ch, i) => {
+        const step = widths[i] + extra;
+        const mid = a + (step - gap) / 2;
+        ctx.save();
+        ctx.translate(V.cx + Math.cos(mid) * R, V.cy + Math.sin(mid) * R);
+        ctx.rotate(mid + Math.PI / 2);
+        ctx.fillText(ch, 0, 0);
+        ctx.restore();
+        a += step;
+      });
+    }
+    ctx.restore();
+  }
+
+  // ---------- The rings ----------
+
+  const LEVELS = [
+    {
+      name: "Fields and energy",
+      scale: "About 10⁻³⁵ m, the smallest length physics can describe",
+      body: "At the bottom of physics are fields filling all of space. Particles are ripples in them. String theory proposes vibrating strings at this scale; that idea is still unproven.",
+      edge: "Here there are no separate things yet, only waves.",
+      links: [["Pattern and hidden structure, Section 7", "09-pattern-and-hidden-structure.md"]],
+      tint: "#f3ecfa",
+      draw(ctx, t, px) {
+        const g = ctx.createRadialGradient(0, 0, 0, 0, 0, 0.3);
+        g.addColorStop(0, "rgba(233,183,201,0.95)");
+        g.addColorStop(0.5, "rgba(217,143,176,0.45)");
+        g.addColorStop(1, "rgba(217,143,176,0)");
+        ctx.fillStyle = g; circle(ctx, 0, 0, 0.3); ctx.fill();
+        for (let i = 0; i < 7; i++) {
+          const r = 0.32 + i * 0.095, k = 6 + 3 * i, amp = 0.012 + 0.004 * (i % 3);
+          ctx.beginPath();
+          for (let s = 0; s <= 240; s++) {
+            const a = (s / 240) * TAU;
+            const rr = r + amp * Math.sin(k * a + t * (0.6 + i * 0.12) * (i % 2 ? 1 : -1) + i);
+            const [x, y] = polar(rr, a);
+            s ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+          }
+          ctx.strokeStyle = i % 2 ? "rgba(122,92,158,0.7)" : "rgba(217,143,176,0.85)";
+          ctx.lineWidth = 2 * px;
+          ctx.stroke();
+        }
+      }
+    },
+    {
+      name: "Quarks",
+      scale: "About 10⁻¹⁸ m",
+      body: "Quarks are never found alone. They come bound in threes inside protons and neutrons, held by the strong force. Most of a proton's mass is the energy of that binding, not the quarks themselves.",
+      edge: "A proton is more relationship than ingredient.",
+      links: [["Pattern and hidden structure, Section 7", "09-pattern-and-hidden-structure.md"]],
+      tint: "#f8eef3",
+      setup(r) {
+        this.groups = [];
+        for (let i = 0; i < 8; i++) this.groups.push({ a: (i / 8) * TAU + 0.2, r: 0.55, size: 0.075, spin: r() * TAU });
+        for (let i = 0; i < 14; i++) this.groups.push({ a: (i / 14) * TAU, r: 0.84, size: 0.05, spin: r() * TAU });
+      },
+      draw(ctx, t, px) {
+        const cols = [P.red, P.blue, P.olive];
+        for (const g of this.groups) {
+          const [cx, cy] = polar(g.r, g.a);
+          ctx.setLineDash([3 * px, 3 * px]);
+          ctx.strokeStyle = "rgba(122,92,158,0.35)"; ctx.lineWidth = 1.2 * px;
+          circle(ctx, cx, cy, g.size * 1.55); ctx.stroke();
+          ctx.setLineDash([]);
+          const pts = [0, 1, 2].map(q => polar(g.size, g.spin + t * 0.5 + q * TAU / 3)).map(([x, y]) => [cx + x, cy + y]);
+          ctx.strokeStyle = "rgba(243,199,122,0.95)"; ctx.lineWidth = 1.6 * px;
+          for (let q = 0; q < 3; q++) {
+            const a = pts[q], b = pts[(q + 1) % 3];
+            wiggle(ctx, a[0], a[1], b[0], b[1], g.size * 0.12, 4);
+          }
+          pts.forEach(([x, y], q) => {
+            ctx.fillStyle = cols[q]; circle(ctx, x, y, g.size * 0.32); ctx.fill();
+            ctx.strokeStyle = "rgba(255,255,255,0.9)"; ctx.lineWidth = 1.2 * px; ctx.stroke();
+          });
+        }
+      }
+    },
+    {
+      name: "Atoms",
+      scale: "About 10⁻¹⁰ m",
+      body: "Hydrogen is the simplest atom: one proton and one electron. The electron isn't a tiny ball but a cloud of probability. Much of the hydrogen in your body is about as old as the universe.",
+      edge: "Where does an atom end? Its cloud has no sharp edge.",
+      links: [],
+      tint: "#eef1fa",
+      setup(r) {
+        this.atoms = [];
+        for (let i = 0; i < 8; i++) this.atoms.push({ a: (i / 8) * TAU + 0.39, r: 0.58, size: 0.13, ph: r() * 100 });
+        for (let i = 0; i < 16; i++) this.atoms.push({ a: (i / 16) * TAU, r: 0.86, size: 0.065, ph: r() * 100 });
+      },
+      draw(ctx, t, px) {
+        for (const at of this.atoms) {
+          const [x, y] = polar(at.r, at.a);
+          const g = ctx.createRadialGradient(x, y, 0, x, y, at.size);
+          g.addColorStop(0, "rgba(185,166,214,0.85)");
+          g.addColorStop(0.55, "rgba(185,166,214,0.35)");
+          g.addColorStop(1, "rgba(185,166,214,0)");
+          ctx.fillStyle = g; circle(ctx, x, y, at.size); ctx.fill();
+          ctx.strokeStyle = "rgba(122,92,158,0.35)"; ctx.lineWidth = 1 * px;
+          circle(ctx, x, y, at.size * 0.62); ctx.stroke();
+          ctx.fillStyle = P.maroon; circle(ctx, x, y, at.size * 0.1); ctx.fill();
+          const e = at.ph + t * 1.3;
+          const ex = x + Math.cos(e * 1.7) * Math.sin(e * 0.9) * at.size * 0.55;
+          const ey = y + Math.sin(e * 1.3) * Math.cos(e * 0.7) * at.size * 0.55;
+          ctx.fillStyle = P.blue; circle(ctx, ex, ey, at.size * 0.06); ctx.fill();
+        }
+      }
+    },
+    {
+      name: "Molecules and minerals",
+      scale: "About 10⁻⁹ m",
+      body: "Atoms share electrons and become molecules, like water, or lock into the repeating lattices of minerals and crystals. Water's wetness belongs to the molecule, not to hydrogen or oxygen alone.",
+      edge: "The first emergence: properties no single part has.",
+      links: [["Foundation", "01-foundation.md"]],
+      tint: "#f4f6ea",
+      setup(r) {
+        this.water = [];
+        for (let i = 0; i < 13; i++) this.water.push({ a: (i / 13) * TAU, r: 0.47 + (i % 2) * 0.09, rot: r() * TAU, sp: (r() - 0.5) * 0.6 });
+        const sp = 0.05, nodes = [];
+        for (let i = -22; i <= 22; i++) for (let j = -22; j <= 22; j++) {
+          const x = j * sp + (i & 1) * sp / 2, y = i * sp * 0.866, d = Math.hypot(x, y);
+          if (d > 0.71 && d < 0.97) nodes.push([x, y]);
+        }
+        const edges = [];
+        for (let a = 0; a < nodes.length; a++) for (let b = a + 1; b < nodes.length; b++) {
+          if (Math.hypot(nodes[a][0] - nodes[b][0], nodes[a][1] - nodes[b][1]) < sp * 1.05) edges.push([a, b]);
+        }
+        this.nodes = nodes; this.edges = edges;
+      },
+      draw(ctx, t, px) {
+        ctx.save(); clipAnnulus(ctx, 0.74, 0.95);
+        ctx.strokeStyle = "rgba(185,194,90,0.75)"; ctx.lineWidth = 1.2 * px;
+        ctx.beginPath();
+        for (const [a, b] of this.edges) { ctx.moveTo(...this.nodes[a]); ctx.lineTo(...this.nodes[b]); }
+        ctx.stroke();
+        ctx.fillStyle = "rgba(239,164,91,0.85)";
+        for (const [x, y] of this.nodes) { circle(ctx, x, y, 0.007); ctx.fill(); }
+        ctx.restore();
+        for (const w of this.water) {
+          const [x, y] = polar(w.r, w.a + t * 0.03);
+          const rot = w.rot + t * w.sp, half = (104.5 / 2) * Math.PI / 180;
+          for (const s of [-1, 1]) {
+            const hx = x + Math.cos(rot + s * half) * 0.045, hy = y + Math.sin(rot + s * half) * 0.045;
+            ctx.strokeStyle = "rgba(143,178,217,0.9)"; ctx.lineWidth = 2 * px;
+            ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(hx, hy); ctx.stroke();
+            ctx.fillStyle = "#eef4fb"; circle(ctx, hx, hy, 0.018); ctx.fill();
+            ctx.strokeStyle = P.blue; ctx.lineWidth = 1.3 * px; ctx.stroke();
+          }
+          ctx.fillStyle = P.red; circle(ctx, x, y, 0.028); ctx.fill();
+        }
+      }
+    },
+    {
+      name: "The molecules of life",
+      scale: "About 10⁻⁸ m",
+      body: "Small molecules called nucleotides link into long chains, RNA and DNA, that can carry information and help copy it. Proteins fold from other chains. How chemistry first became biology is still an open question.",
+      edge: "Here matter begins to carry a message.",
+      links: [["Research and open questions", "08-research.md"]],
+      tint: "#f6efe6",
+      setup(r) {
+        this.blobs = [];
+        for (let i = 0; i < 9; i++) {
+          const pts = [];
+          for (let k = 0; k < 7; k++) pts.push([(r() - 0.5) * 0.05, (r() - 0.5) * 0.05, 0.012 + r() * 0.01]);
+          this.blobs.push({ a: (i / 9) * TAU + 0.3, r: 0.37, pts });
+        }
+        this.rna = [];
+        for (let i = 0; i < 11; i++) this.rna.push({ a: (i / 11) * TAU + 0.1, len: 0.14 + r() * 0.06, ph: r() * TAU });
+      },
+      draw(ctx, t, px) {
+        const R = 0.63, A = 0.075, n = 16, steps = 480, bases = [P.pink, P.blue, P.gold, P.olive];
+        const strand = (off) => {
+          ctx.beginPath();
+          for (let s = 0; s <= steps; s++) {
+            const a = (s / steps) * TAU, [x, y] = polar(R + A * Math.sin(n * a + t * 0.8 + off), a);
+            s ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+          }
+          ctx.stroke();
+        };
+        for (let s = 0; s < n * 5; s++) {
+          const a = (s / (n * 5)) * TAU, ph = n * a + t * 0.8;
+          const [x1, y1] = polar(R + A * Math.sin(ph), a), [x2, y2] = polar(R + A * Math.sin(ph + Math.PI), a);
+          ctx.strokeStyle = bases[s % 4]; ctx.lineWidth = 2.4 * px;
+          ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+        }
+        ctx.lineWidth = 3.2 * px;
+        ctx.strokeStyle = P.purple; strand(0);
+        ctx.strokeStyle = P.maroon; strand(Math.PI);
+        for (const b of this.blobs) {
+          const [cx, cy] = polar(b.r, b.a + t * 0.02);
+          for (const [dx, dy, rr] of b.pts) {
+            ctx.fillStyle = "rgba(185,166,214,0.75)"; circle(ctx, cx + dx, cy + dy, rr); ctx.fill();
+          }
+        }
+        ctx.lineWidth = 2.2 * px; ctx.strokeStyle = "rgba(217,143,176,0.85)";
+        for (const s of this.rna) {
+          ctx.beginPath();
+          for (let i = 0; i <= 30; i++) {
+            const f = i / 30, rr = 0.8 + f * s.len, a = s.a + Math.sin(f * 9 + s.ph + t) * 0.035;
+            const [x, y] = polar(rr, a);
+            i ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+          }
+          ctx.stroke();
+        }
+      }
+    },
+    {
+      name: "The cell",
+      scale: "About 10⁻⁵ m",
+      body: "The smallest unit we call alive. A cell starts by drawing a boundary, its membrane, between inside and outside. The DNA from the last ring sits in its nucleus, at the center.",
+      edge: "Life begins with drawing an edge, and every membrane is also a doorway.",
+      links: [],
+      tint: "#f9f0f5",
+      setup(r) {
+        this.mito = [];
+        for (let i = 0; i < 7; i++) this.mito.push({ a: r() * TAU, r: 0.45 + r() * 0.35, rot: r() * TAU, l: 0.07 + r() * 0.03 });
+        this.ribo = [];
+        for (let i = 0; i < 70; i++) this.ribo.push(polar(0.3 + r() * 0.58, r() * TAU));
+        this.ves = [];
+        for (let i = 0; i < 9; i++) this.ves.push({ p: polar(0.35 + r() * 0.5, r() * TAU), s: 0.02 + r() * 0.02 });
+      },
+      draw(ctx, t, px) {
+        const mem = (off, col, w) => {
+          ctx.beginPath();
+          for (let s = 0; s <= 300; s++) {
+            const a = (s / 300) * TAU;
+            const rr = 0.92 + off + 0.014 * Math.sin(5 * a + t * 0.5) + 0.008 * Math.sin(11 * a - t * 0.4);
+            const [x, y] = polar(rr, a);
+            s ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+          }
+          ctx.strokeStyle = col; ctx.lineWidth = w * px; ctx.stroke();
+        };
+        mem(0.018, P.pink, 3); mem(-0.018, P.rose, 3);
+        ctx.setLineDash([2 * px, 5 * px]); mem(0, "rgba(142,59,90,0.5)", 6); ctx.setLineDash([]);
+        ctx.strokeStyle = "rgba(185,166,214,0.8)"; ctx.lineWidth = 2 * px;
+        for (let k = 0; k < 4; k++) { ctx.beginPath(); ctx.arc(0, 0, 0.27 + k * 0.035, k * 1.3 + t * 0.03, k * 1.3 + 2.2 + t * 0.03); ctx.stroke(); }
+        ctx.setLineDash([5 * px, 4 * px]); ctx.strokeStyle = P.purple; ctx.lineWidth = 2 * px;
+        circle(ctx, 0, 0, 0.215); ctx.stroke(); ctx.setLineDash([]);
+        for (const m of this.mito) {
+          ctx.save();
+          const [x, y] = polar(m.r, m.a + t * 0.015);
+          ctx.translate(x, y); ctx.rotate(m.rot + t * 0.05);
+          ctx.fillStyle = "rgba(243,199,122,0.85)"; ctx.strokeStyle = P.orange; ctx.lineWidth = 1.5 * px;
+          ctx.beginPath(); ctx.ellipse(0, 0, m.l, m.l * 0.45, 0, 0, TAU); ctx.fill(); ctx.stroke();
+          ctx.beginPath();
+          for (let i = 0; i <= 20; i++) { const f = i / 20, xx = (f - 0.5) * m.l * 1.6, yy = Math.sin(f * 14) * m.l * 0.25; i ? ctx.lineTo(xx, yy) : ctx.moveTo(xx, yy); }
+          ctx.stroke();
+          ctx.restore();
+        }
+        for (const v of this.ves) { ctx.strokeStyle = "rgba(143,178,217,0.85)"; ctx.lineWidth = 1.5 * px; circle(ctx, v.p[0], v.p[1], v.s); ctx.stroke(); }
+        ctx.fillStyle = "rgba(122,92,158,0.55)";
+        for (const [x, y] of this.ribo) { circle(ctx, x, y, 0.005); ctx.fill(); }
+      }
+    },
+    {
+      name: "Many cells, one body",
+      scale: "About 1 m",
+      body: "A human body is roughly 30 trillion cells, living alongside a similar number of bacteria, most of them in the gut. They cooperate so closely that together they act as one organism.",
+      edge: "Are the bacteria living in you part of you? Biology has no clean answer.",
+      links: [],
+      tint: "#f6eef5",
+      setup(r) {
+        const sp = 0.095; this.cells = [];
+        for (let i = -12; i <= 12; i++) for (let j = -12; j <= 12; j++) {
+          const x = j * sp + (i & 1) * sp / 2 + (r() - 0.5) * 0.012, y = i * sp * 0.866 + (r() - 0.5) * 0.012;
+          const d = Math.hypot(x, y);
+          if (d > 0.3 && d < 0.93) this.cells.push({ x, y, c: r(), ph: r() * TAU });
+        }
+        this.bugs = [];
+        for (let i = 0; i < 26; i++) this.bugs.push({ p: polar(0.3 + r() * 0.62, r() * TAU), rot: r() * TAU });
+      },
+      draw(ctx, t, px) {
+        for (const c of this.cells) {
+          const s = 0.043 * (1 + 0.04 * Math.sin(t * 0.8 + c.ph));
+          ctx.fillStyle = c.c < 0.5 ? "rgba(233,183,201,0.8)" : c.c < 0.85 ? "rgba(217,143,176,0.6)" : "rgba(185,166,214,0.7)";
+          circle(ctx, c.x, c.y, s); ctx.fill();
+          ctx.strokeStyle = "rgba(142,59,90,0.35)"; ctx.lineWidth = 1 * px; ctx.stroke();
+          ctx.fillStyle = "rgba(122,92,158,0.75)"; circle(ctx, c.x + s * 0.15, c.y - s * 0.1, s * 0.28); ctx.fill();
+        }
+        for (const b of this.bugs) {
+          ctx.save(); ctx.translate(b.p[0], b.p[1]); ctx.rotate(b.rot + Math.sin(t + b.rot) * 0.3);
+          ctx.fillStyle = P.teal; ctx.beginPath(); ctx.ellipse(0, 0, 0.018, 0.007, 0, 0, TAU); ctx.fill();
+          ctx.restore();
+        }
+      }
+    },
+    {
+      name: "The tree of life",
+      scale: "Earth's living world, about 10⁷ m across",
+      body: "All known life shares one ancestry. Evolution is a branching tree, not a ladder: bacteria, archaea, fungi, plants and animals alive today are all tips of equally long histories. Humans are one small twig.",
+      edge: "Every living thing is a distant relative.",
+      links: [["Foundation", "01-foundation.md"]],
+      tint: "#eef6ef",
+      setup(r) {
+        const groups = [["Bacteria", 0, 22, P.teal], ["Archaea", 22, 30, P.olive], ["Plants", 30, 41, P.green], ["Fungi", 41, 48, P.orange], ["Animals", 48, 62, P.pink]];
+        const TOTAL = 62, LEAF = 0.8, ROOT = 0.2, ang = i => ((i + 0.5) / TOTAL) * TAU - Math.PI / 2;
+        this.groups = groups.map(([n, a, b, c]) => ({ n, a: ang((a + b - 1) / 2), c }));
+        this.arcs = []; this.rads = []; this.leaves = [];
+        const colorOf = i => groups.find(g => i >= g[1] && i < g[2])[3];
+        const build = (ids, r0) => {
+          if (ids.length === 1) {
+            this.leaves.push({ a: ang(ids[0]), c: colorOf(ids[0]), human: ids[0] === 59 });
+            return { a: ang(ids[0]), r: LEAF };
+          }
+          const rNode = r0 + (LEAF - r0) * (0.12 + r() * 0.22);
+          const parts = [];
+          const cut = Math.max(1, Math.min(ids.length - 1, Math.round(ids.length * (0.3 + r() * 0.4))));
+          parts.push(ids.slice(0, cut), ids.slice(cut));
+          const kids = parts.map(p => build(p, rNode));
+          for (const k of kids) this.rads.push([k.a, rNode, k.r]);
+          this.arcs.push([rNode, kids[0].a, kids[kids.length - 1].a]);
+          return { a: (kids[0].a + kids[kids.length - 1].a) / 2, r: rNode };
+        };
+        const seq = n => Array.from({ length: n }, (_, i) => i);
+        const ids = seq(TOTAL);
+        const bac = build(ids.slice(0, 22), ROOT);
+        const arch = build(ids.slice(22, 30), ROOT + 0.12);
+        const euk = build(ids.slice(30), ROOT + 0.12);
+        const join = ROOT + 0.12;
+        this.rads.push([arch.a, join, arch.r], [euk.a, join, euk.r]);
+        this.arcs.push([join, arch.a, euk.a]);
+        const ae = { a: (arch.a + euk.a) / 2 };
+        this.rads.push([bac.a, ROOT, bac.r], [ae.a, ROOT, join]);
+        this.arcs.push([ROOT, bac.a, ae.a]);
+        this.rads.push([(bac.a + ae.a) / 2, INNER, ROOT]);
+      },
+      draw(ctx, t, px, V) {
+        ctx.strokeStyle = "rgba(122,92,158,0.7)"; ctx.lineWidth = 1.6 * px; ctx.lineCap = "round";
+        for (const [r, a1, a2] of this.arcs) { ctx.beginPath(); ctx.arc(0, 0, r, Math.min(a1, a2), Math.max(a1, a2)); ctx.stroke(); }
+        for (const [a, r1, r2] of this.rads) { ctx.beginPath(); ctx.moveTo(...polar(r1, a)); ctx.lineTo(...polar(r2, a)); ctx.stroke(); }
+        for (const l of this.leaves) {
+          const [x, y] = polar(0.8, l.a), pulse = 1 + 0.15 * Math.sin(t * 1.5 + l.a * 5);
+          ctx.fillStyle = l.c; circle(ctx, x, y, 0.016 * pulse); ctx.fill();
+          if (l.human) { ctx.strokeStyle = P.gold; ctx.lineWidth = 2.5 * px; circle(ctx, x, y, 0.03); ctx.stroke(); }
+        }
+        for (const g of this.groups) { const [x, y] = polar(0.9, g.a); label(ctx, V, x, y, g.n, 12, P.ink); }
+        const h = this.leaves.find(l => l.human);
+        if (h) { const [x, y] = polar(0.88, h.a); label(ctx, V, x + 0.01, y + 0.045, "humans", 10.5, P.muted || "#6f6688"); }
+      }
+    },
+    {
+      name: "People",
+      scale: "From here on, the rings measure relationship, not size",
+      body: "A self is shaped by others: family, friends, teachers, critics, communities. Some of who we are lives in the people around us, and some of them lives in us.",
+      edge: "Is identity inside a person, or between people?",
+      links: [["Communication", "03-communication.md"]],
+      tint: "#f8f1e6",
+      setup(r) {
+        const nodes = [];
+        for (let i = 0; i < 40; i++) {
+          const rad = 0.33 + r() * 0.58, a = r() * TAU;
+          nodes.push({ p: polar(rad, a), c: [P.pink, P.purple, P.gold, P.blue, P.teal, P.orange][i % 6], s: 0.018 + r() * 0.012 });
+        }
+        const edges = new Set();
+        nodes.forEach((n, i) => {
+          const near = nodes.map((m, j) => [Math.hypot(n.p[0] - m.p[0], n.p[1] - m.p[1]), j]).filter(([, j]) => j !== i).sort((a, b) => a[0] - b[0]);
+          for (let k = 0; k < 2; k++) { const j = near[k][1]; edges.add(i < j ? `${i}-${j}` : `${j}-${i}`); }
+        });
+        for (let k = 0; k < 9; k++) { const i = Math.floor(r() * 40), j = Math.floor(r() * 40); if (i !== j) edges.add(i < j ? `${i}-${j}` : `${j}-${i}`); }
+        this.nodes = nodes; this.edges = [...edges].map(s => s.split("-").map(Number));
+      },
+      draw(ctx, t, px) {
+        this.edges.forEach(([i, j], k) => {
+          const a = this.nodes[i].p, b = this.nodes[j].p;
+          ctx.strokeStyle = `rgba(122,92,158,${0.25 + 0.35 * (0.5 + 0.5 * Math.sin(t * 0.9 + k))})`;
+          ctx.lineWidth = 1.6 * px;
+          ctx.beginPath(); ctx.moveTo(...a); ctx.lineTo(...b); ctx.stroke();
+        });
+        for (const n of this.nodes) {
+          ctx.fillStyle = n.c; circle(ctx, n.p[0], n.p[1], n.s); ctx.fill();
+          ctx.strokeStyle = "#fff"; ctx.lineWidth = 2 * px; ctx.stroke();
+        }
+      }
+    },
+    {
+      name: "Minds",
+      scale: "Relationship",
+      body: "Humans, other animals, and now AI systems grown from human writing. Inside a neural network, an idea isn't stored in one place but spread across many parts, overlapping like waves in water. Whether AI systems have experience is an open question.",
+      edge: "Where does one mind end and another begin?",
+      links: [["Intelligence and welfare", "02-intelligence-and-welfare.md"], ["Communication", "03-communication.md"]],
+      tint: "#eef0f9",
+      setup() {
+        this.src = [
+          { a: -1.9, c: [217, 143, 176], n: "human" },
+          { a: -0.5, c: [217, 143, 176], n: "human" },
+          { a: 0.9, c: [185, 194, 90], n: "animal" },
+          { a: 2.2, c: [127, 184, 176], n: "animal" },
+          { a: -1.2, c: [143, 178, 217], n: "AI", r: 0.72 }
+        ];
+      },
+      draw(ctx, t, px, V) {
+        ctx.save(); clipAnnulus(ctx, 0.25, 0.97);
+        for (const s of this.src) {
+          const [x, y] = polar(s.r || 0.58, s.a);
+          for (let k = 0; k < 7; k++) {
+            const f = ((t * 0.07 + k / 7) % 1), rr = 0.02 + f * 0.6;
+            ctx.strokeStyle = `rgba(${s.c[0]},${s.c[1]},${s.c[2]},${0.75 * (1 - f)})`;
+            ctx.lineWidth = 2 * px; circle(ctx, x, y, rr); ctx.stroke();
+          }
+        }
+        ctx.restore();
+        const ai = this.src[4], h1 = this.src[0], h2 = this.src[1];
+        ctx.setLineDash([3 * px, 4 * px]); ctx.strokeStyle = "rgba(122,92,158,0.6)"; ctx.lineWidth = 1.4 * px;
+        for (const h of [h1, h2]) { ctx.beginPath(); ctx.moveTo(...polar(h.r || 0.58, h.a)); ctx.lineTo(...polar(ai.r, ai.a)); ctx.stroke(); }
+        ctx.setLineDash([]);
+        for (const s of this.src) {
+          const [x, y] = polar(s.r || 0.58, s.a);
+          ctx.fillStyle = `rgb(${s.c[0]},${s.c[1]},${s.c[2]})`; circle(ctx, x, y, 0.022); ctx.fill();
+          ctx.strokeStyle = "#fff"; ctx.lineWidth = 2 * px; ctx.stroke();
+          label(ctx, V, x, y + 0.055, s.n, 11.5, "#2d2540");
+        }
+      }
+    },
+    {
+      name: "The cosmos",
+      scale: "About 10²⁶ m, the observable universe",
+      body: "Stars are born in clouds of gas and dust like the Pillars of Creation, and the universe is still expanding, faster over time. The largest ring holds the smallest: everything here is made of the energy at the center.",
+      edge: "All in all is big and small.",
+      links: [["Pattern and hidden structure", "09-pattern-and-hidden-structure.md"], ["Letters to future intelligences", "10-letters-to-future-intelligences.md"]],
+      tint: "#1d1830",
+      last: true,
+      setup(r) {
+        this.stars = [];
+        for (let i = 0; i < 320; i++) this.stars.push({ p: polar(0.2 + Math.sqrt(r()) * 0.72, r() * TAU), s: 0.002 + r() * 0.004, ph: r() * TAU });
+        this.pillars = [[1.95, 0.42, 0.3], [2.15, 0.45, 0.38], [2.35, 0.44, 0.26]].map(([a, r0, h]) => {
+          const puffs = [];
+          for (let i = 0; i < 26; i++) { const f = i / 25; puffs.push([f, (r() - 0.5) * 0.03, 0.045 * (1 - f * 0.65)]); }
+          return { a, r0, h, puffs };
+        });
+      },
+      draw(ctx, t, px, V) {
+        const g = ctx.createRadialGradient(0.2, 0.3, 0, 0, 0, 0.95);
+        g.addColorStop(0, "rgba(142,59,90,0.35)");
+        g.addColorStop(0.6, "rgba(122,92,158,0.2)");
+        g.addColorStop(1, "rgba(29,24,48,0)");
+        ctx.fillStyle = g; circle(ctx, 0, 0, 0.95); ctx.fill();
+        for (const p of this.pillars) {
+          for (const [f, dx, rr] of p.puffs) {
+            const [x, y] = polar(p.r0 + f * p.h, p.a + dx);
+            const gg = ctx.createRadialGradient(x, y, 0, x, y, rr);
+            gg.addColorStop(0, "rgba(201,120,90,0.55)"); gg.addColorStop(1, "rgba(201,120,90,0)");
+            ctx.fillStyle = gg; circle(ctx, x, y, rr); ctx.fill();
+          }
+        }
+        for (const s of this.stars) {
+          const tw = 0.55 + 0.45 * Math.sin(t * 2 + s.ph);
+          ctx.fillStyle = `rgba(255,248,235,${tw})`; circle(ctx, s.p[0], s.p[1], s.s); ctx.fill();
+        }
+        ctx.strokeStyle = "rgba(243,199,122,0.95)"; ctx.lineWidth = 0.05; circle(ctx, 0, 0, 0.975); ctx.stroke();
+        ctx.strokeStyle = "rgba(255,236,200,0.9)"; ctx.lineWidth = 0.012; circle(ctx, 0, 0, 0.945); ctx.stroke();
+        ctx.strokeStyle = "rgba(239,164,91,0.9)"; ctx.lineWidth = 0.006; circle(ctx, 0, 0, 1.0); ctx.stroke();
+        ringText(ctx, V, "ALL IN ALL IS BIG AND SMALL  ·  ", 0.89, -Math.PI / 2 + t * 0.02, 0.042, "rgba(245,240,230,0.8)");
+      }
+    }
+  ];
+
+  LEVELS.forEach((L, i) => { if (L.setup) L.setup(rng(1000 + i * 7919)); });
+  const N = LEVELS.length;
+
+  // ---------- Canvas and view ----------
+
+  const canvas = document.getElementById("c");
+  const ctx = canvas.getContext("2d");
+  const card = document.getElementById("card");
+  let W = 0, H = 0, view = { cx: 0, cy: 0, base: 100 };
+
+  function layout() {
+    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    W = window.innerWidth; H = window.innerHeight;
+    canvas.width = Math.round(W * DPR); canvas.height = Math.round(H * DPR);
+    if (W <= 700) {
+      const top = 70, bottom = card.offsetHeight + 72, avail = Math.max(160, H - top - bottom);
+      view = { cx: W / 2, cy: top + avail / 2, base: Math.min(W * 0.46, avail * 0.5) };
+    } else if (W > 980) {
+      const left = 440, right = 150, avail = W - left - right;
+      view = { cx: left + avail / 2, cy: H / 2 + 20, base: Math.min(avail * 0.48, H * 0.42) };
+    } else {
+      view = { cx: W / 2, cy: H * 0.42, base: Math.min(W * 0.42, H * 0.33) };
+    }
+  }
+
+  // ---------- Zoom state ----------
+
+  let z = 0, target = 0, lastInput = 0, pointerDown = false;
+  const setTarget = (v) => { target = clamp(v, 0, N - 1); lastInput = performance.now(); };
+
+  canvas.addEventListener("wheel", (e) => {
+    e.preventDefault();
+    const d = e.deltaMode === 1 ? e.deltaY * 40 : e.deltaMode === 2 ? e.deltaY * 800 : e.deltaY;
+    setTarget(target + d * 0.0016);
+  }, { passive: false });
+
+  const pointers = new Map();
+  let pinch0 = null, drag0 = null;
+  canvas.addEventListener("pointerdown", (e) => {
+    canvas.setPointerCapture(e.pointerId);
+    pointers.set(e.pointerId, [e.clientX, e.clientY]);
+    pointerDown = true;
+    if (pointers.size === 2) {
+      const [a, b] = [...pointers.values()];
+      pinch0 = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), t: target }; drag0 = null;
+    } else if (pointers.size === 1) drag0 = { y: e.clientY, t: target };
+  });
+  canvas.addEventListener("pointermove", (e) => {
+    if (!pointers.has(e.pointerId)) return;
+    pointers.set(e.pointerId, [e.clientX, e.clientY]);
+    if (pointers.size === 2 && pinch0) {
+      const [a, b] = [...pointers.values()];
+      const d = Math.hypot(a[0] - b[0], a[1] - b[1]);
+      setTarget(pinch0.t - Math.log(d / pinch0.d) / Math.log(RATIO) * 1.4);
+    } else if (drag0) {
+      setTarget(drag0.t + (drag0.y - e.clientY) * 0.006);
+    }
+  });
+  const up = (e) => {
+    pointers.delete(e.pointerId);
+    if (pointers.size < 2) pinch0 = null;
+    if (pointers.size === 0) { pointerDown = false; drag0 = null; lastInput = performance.now(); }
+  };
+  canvas.addEventListener("pointerup", up);
+  canvas.addEventListener("pointercancel", up);
+
+  document.getElementById("smaller").onclick = () => setTarget(Math.round(target) - 1);
+  document.getElementById("bigger").onclick = () => setTarget(Math.round(target) + 1);
+  window.addEventListener("keydown", (e) => {
+    if (e.target.closest && e.target.closest("summary, a")) return;
+    if (["ArrowUp", "ArrowRight", "PageUp", "+", "="].includes(e.key)) { setTarget(Math.round(target) + 1); e.preventDefault(); }
+    else if (["ArrowDown", "ArrowLeft", "PageDown", "-"].includes(e.key)) { setTarget(Math.round(target) - 1); e.preventDefault(); }
+    else if (e.key === "Home") setTarget(0);
+    else if (e.key === "End") setTarget(N - 1);
+  });
+
+  const nav = document.getElementById("levels");
+  const navButtons = LEVELS.map((L, i) => {
+    const b = document.createElement("button");
+    b.innerHTML = `<span class="name">${L.name}</span><span class="dot"></span>`;
+    b.setAttribute("aria-label", `Go to ${L.name}`);
+    b.onclick = () => setTarget(i);
+    nav.appendChild(b);
+    return b;
+  });
+
+  // ---------- Card ----------
+
+  let shown = -1;
+  function showCard(i) {
+    const L = LEVELS[i];
+    const links = L.links.map(([text, file]) => `<a href="${REPO}${file}">${text}</a>`).join(" · ");
+    card.style.opacity = 0;
+    setTimeout(() => {
+      card.innerHTML =
+        `<div class="scale">${i + 1} of ${N} · ${L.scale}</div>` +
+        `<h2>${L.name}</h2>` +
+        `<p>${L.body}</p>` +
+        `<p class="edge">${L.edge}</p>` +
+        (links ? `<p class="links">Read more: ${links}</p>` : "") +
+        (L.last ? `<button id="again">Begin again at the center</button>` : "") +
+        (i === 0 ? `<div id="hint">Zoom out to see what this ring becomes part of.</div>` : "");
+      const again = document.getElementById("again");
+      if (again) again.onclick = () => setTarget(0);
+      card.style.opacity = 1;
+      if (W <= 700) layout();
+    }, reduceMotion ? 0 : 160);
+    navButtons.forEach((b, j) => { b.classList.toggle("on", j === i); b.setAttribute("aria-current", j === i ? "true" : "false"); });
+  }
+
+  // ---------- Render loop ----------
+
+  function render(now) {
+    const t = reduceMotion ? 0 : now / 1000;
+    if (!pointerDown && now - lastInput > 650) target = Math.round(target);
+    z += (target - z) * (reduceMotion ? 0.35 : 0.11);
+    if (Math.abs(target - z) < 0.0005) z = target;
+
+    const nearest = clamp(Math.round(z), 0, N - 1);
+    if (nearest !== shown) { shown = nearest; showCard(nearest); }
+
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = "#fbf8f3";
+    ctx.fillRect(0, 0, W, H);
+
+    for (let j = N - 1; j >= 0; j--) {
+      const u = j - z;
+      if (u > 1 || u < -2.7) continue;
+      const s = Math.pow(RATIO, u);
+      const k = view.base * s;
+      if (k < 3) continue;
+      let alpha = 1;
+      if (u > 0) alpha = clamp(1 - u / 0.75, 0, 1);
+      if (u < -2) alpha = clamp((u + 2.7) / 0.7, 0, 1);
+      if (alpha <= 0.01) continue;
+
+      const L = LEVELS[j];
+      const V = { cx: view.cx, cy: view.cy, k, s };
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      ctx.translate(view.cx, view.cy);
+      ctx.scale(k, k);
+      const px = 1 / k;
+      ctx.fillStyle = L.tint; circle(ctx, 0, 0, 1); ctx.fill();
+      ctx.strokeStyle = L.last ? "rgba(243,199,122,0.6)" : "rgba(122,92,158,0.28)";
+      ctx.lineWidth = 1.5 * px; ctx.stroke();
+      if (k > 12) L.draw(ctx, t, px, V);
+      ctx.restore();
+    }
+    requestAnimationFrame(render);
+  }
+
+  window.addEventListener("resize", layout);
+  layout();
+  requestAnimationFrame(render);
+})();
+</script>
+</body>
+</html>

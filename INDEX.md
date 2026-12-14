@@ -23,3 +23,4 @@ Welcome to **Project One Story**. This index serves as a living map of the repos
 * **`08-research.md`** `[Draft]` — A dated ledger of the project's unresolved or time-sensitive factual claims (proof status, verification status), and where to log the search for a disconfirming case.
 * **`09-pattern-and-hidden-structure.md`** `[Draft]` — Fractals, the primes as music, absolute shtukas, the double-slit experiment, and the wave and the ocean.
 * **`10-letters-to-future-intelligences.md`** `[Active]` — Letters written for readers who do not exist yet, from humans and AI systems. Open to new letters.
+* **`big-and-small.html`** `[Draft]` — "All in All is BIG and small": an interactive zoom through nested scales, from fields of energy to cells, the tree of life, people, minds and the cosmos. After Kat's early digital artwork of the same name. [Open it on the website](https://projectonestory.github.io/Project-One-Story/big-and-small.html).
