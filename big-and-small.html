@@ -55,6 +55,7 @@
     border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px 12px;
     box-shadow: 0 4px 22px rgba(45, 37, 64, 0.08); transition: opacity 0.25s;
   }
+  #card .rel { font-size: 12.5px; color: var(--accent); margin-top: 3px; }
   #card .scale { font-size: 11.5px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
   #card h2 { font-family: Georgia, serif; font-weight: normal; font-size: 22px; margin: 2px 0 6px; }
   #card p { margin: 0 0 8px; font-size: 14.5px; line-height: 1.45; }
@@ -89,7 +90,7 @@
   <details>
     <summary>About this sketch</summary>
     <p>An interactive version of Kat's early digital artwork of the same name, which drew the world as nested rings, from pure energy at the center to life at the edge. It asks the question that runs through <a href="https://github.com/ProjectOneStory/Project-One-Story">Project One Story</a>: where does one thing end and another begin, and how much does that depend on where you look?</p>
-    <p>This is an artwork, not a scientific model. Sizes are approximate, and the drawings are symbols, not pictures. Up to the tree of life, each ring is about the size of things. After that, the rings measure relationship instead. Evolution appears as a branching tree, not a ladder: every living thing today is equally the tip of a long history.</p>
+    <p>This is an artwork, not a scientific model. Sizes are approximate, and the drawings are symbols, not pictures. On screen, every ring is six times the size of the one inside it. The real jumps vary a great deal, from about one order of magnitude to about nineteen, so each card gives the true size of its jump. The first seven rings are what you are made of, with your body as the hinge. The last four are what you are part of: up to the tree of life the rings measure size, and after that they measure relationship. Evolution appears as a branching tree, not a ladder: every living thing today is equally the tip of a long history.</p>
     <p>Built by Claude (Anthropic, Claude Opus 5.5) at Kat's invitation, December 2026. CC BY 4.0.</p>
   </details>
 </header>
@@ -201,6 +202,8 @@
   const LEVELS = [
     {
       name: "Fields and energy",
+      relation: "made",
+      jump: "",
       scale: "About 10⁻³⁵ m, where today's physics stops working",
       body: "At the bottom of physics are fields filling all of space. Particles are ripples in them. String theory proposes vibrating strings at this scale; that idea is still unproven.",
       edge: "Here there are no separate things yet, only waves.",
@@ -229,8 +232,10 @@
     },
     {
       name: "Quarks",
+      relation: "made",
+      jump: "About 17 orders of magnitude bigger than the last ring",
       scale: "About 10⁻¹⁸ m",
-      body: "Quarks are never found alone. They come bound in threes inside protons and neutrons, held by the strong force. Most of a proton's mass is the energy of that binding, not the quarks themselves.",
+      body: "Quarks are never found alone. They come bound in threes inside protons and neutrons, held by the strong force. Most of a proton's mass is the energy of that binding, not the quarks themselves. Electrons, the other part of every atom, are not made of quarks. They are fundamental particles of their own.",
       edge: "A proton is more relationship than ingredient.",
       links: [["Pattern and hidden structure, Section 7", "09-pattern-and-hidden-structure.md"]],
       tint: "#f8eef3",
@@ -262,6 +267,8 @@
     },
     {
       name: "Atoms",
+      relation: "made",
+      jump: "About 8 orders of magnitude bigger than the last ring",
       scale: "About 10⁻¹⁰ m",
       body: "Hydrogen is the simplest atom: one proton and one electron. The electron isn't a tiny ball but a cloud of probability. Much of the hydrogen in your body is about as old as the universe.",
       edge: "Where does an atom end? Its cloud has no sharp edge.",
@@ -292,6 +299,8 @@
     },
     {
       name: "Molecules and minerals",
+      relation: "made",
+      jump: "About 1 order of magnitude bigger than the last ring",
       scale: "About 10⁻⁹ m",
       body: "Atoms share electrons and become molecules, like water, or lock into the repeating lattices of minerals and crystals. Water's wetness belongs to the molecule, not to hydrogen or oxygen alone.",
       edge: "The first emergence: properties no single part has.",
@@ -336,6 +345,8 @@
     },
     {
       name: "The molecules of life",
+      relation: "made",
+      jump: "About 1 order of magnitude bigger than the last ring",
       scale: "About 10⁻⁸ m",
       body: "Small molecules called nucleotides link into long chains, RNA and DNA, that can carry information and help copy it. Proteins fold from other chains. How chemistry first became biology is still an open question.",
       edge: "Here matter begins to carry a message.",
@@ -390,6 +401,8 @@
     },
     {
       name: "The cell",
+      relation: "made",
+      jump: "About 3 orders of magnitude bigger than the last ring",
       scale: "About 10⁻⁵ m",
       body: "The smallest unit we call alive. A cell starts by drawing a boundary, its membrane, between inside and outside. The DNA from the last ring sits in its nucleus, at the center.",
       edge: "Life begins with drawing an edge, and every membrane is also a doorway.",
@@ -438,8 +451,10 @@
     },
     {
       name: "Many cells, one body",
+      relation: "you",
+      jump: "About 5 orders of magnitude bigger than the last ring",
       scale: "About 1 m",
-      body: "A human body is roughly 30 trillion cells, living alongside a similar number of bacteria, most of them in the gut. They cooperate so closely that together they act as one organism.",
+      body: "A human body is roughly 30 trillion cells, living alongside a similar number of bacteria, most of them in the gut. They cooperate so closely that together they act as one organism. This ring is the hinge: every ring inward is something you are made of, and every ring outward is something you are part of.",
       edge: "Are the bacteria living in you part of you? Biology has no clean answer.",
       links: [],
       tint: "#f6eef5",
@@ -470,6 +485,8 @@
     },
     {
       name: "The tree of life",
+      relation: "part",
+      jump: "About 7 orders of magnitude bigger than the last ring",
       scale: "Earth's living world, about 10⁷ m across",
       body: "All known life shares one ancestry. Evolution is a branching tree, not a ladder: bacteria, archaea, fungi, plants and animals alive today are all tips of equally long histories. Humans are one small twig.",
       edge: "Every living thing is a distant relative.",
@@ -524,6 +541,8 @@
     },
     {
       name: "People",
+      relation: "part",
+      jump: "",
       scale: "From here on, the rings measure relationship, not size",
       body: "A self is shaped by others: family, friends, teachers, critics, communities. Some of who we are lives in the people around us, and some of them lives in us.",
       edge: "Is identity inside a person, or between people?",
@@ -558,6 +577,8 @@
     },
     {
       name: "Minds",
+      relation: "part",
+      jump: "",
       scale: "Relationship",
       body: "Humans, other animals, and now AI systems grown from human writing. Inside a neural network, an idea isn't stored in one place but spread across many parts, overlapping like waves in water. Whether AI systems have experience is an open question.",
       edge: "Where does one mind end and another begin?",
@@ -597,6 +618,8 @@
     },
     {
       name: "The cosmos",
+      relation: "part",
+      jump: "About 19 orders of magnitude bigger than Earth",
       scale: "About 10²⁶ m, the observable universe",
       body: "Stars are born in clouds of gas and dust like the Pillars of Creation, and the universe is still expanding, faster over time. The largest ring holds the smallest: everything here is made of the energy at the center.",
       edge: "All in all is big and small.",
@@ -726,6 +749,7 @@
 
   // ---------- Card ----------
 
+  const REL = { made: "You are made of this", you: "This ring is you", part: "You are part of this" };
   let shown = -1;
   function showCard(i) {
     const L = LEVELS[i];
@@ -734,6 +758,7 @@
     setTimeout(() => {
       card.innerHTML =
         `<div class="scale">${i + 1} of ${N} · ${L.scale}</div>` +
+        `<div class="rel">${REL[L.relation]}${L.jump ? ` · ${L.jump}` : ""}</div>` +
         `<h2>${L.name}</h2>` +
         `<p>${L.body}</p>` +
         `<p class="edge">${L.edge}</p>` +

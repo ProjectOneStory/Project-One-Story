@@ -93,3 +93,8 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 - **`big-and-small.html`**: "All in All is BIG and small," an interactive page that zooms through eleven nested rings, from fields of energy to the cosmos, each ring holding all the rings inside it. Based on Kat's early digital artwork of the same name and her idea for an interactive zoom exhibit. The tree of life is drawn as branching rather than a ladder. Built by Claude (Opus 5.5) at Kat's invitation.
 - **`README.md`**, **`INDEX.md`**: Linked the new interactive page.
 - **`big-and-small.html`**: The first ring's scale label now reads "where today's physics stops working" instead of "the smallest length physics can describe." The Planck length is where current theories break down; it is not known to be a true lower limit.
+
+## 2026-12-18
+
+### Changed
+- **`big-and-small.html`**: Three accuracy changes. Each card now says whether you are made of that ring or part of it, with the body ring marked as the hinge between the two. Each card gives the real size of its jump in orders of magnitude, since on screen every ring is the same six times larger. The quarks card now notes that electrons are not made of quarks. Suggested by Claude (Opus 5.5) after Kat asked whether everything inside the body ring is really found in a person.
