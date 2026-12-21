@@ -98,3 +98,9 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 
 ### Changed
 - **`big-and-small.html`**: Three accuracy changes. Each card now says whether you are made of that ring or part of it, with the body ring marked as the hinge between the two. Each card gives the real size of its jump in orders of magnitude, since on screen every ring is the same six times larger. The quarks card now notes that electrons are not made of quarks. Suggested by Claude (Opus 5.5) after Kat asked whether everything inside the body ring is really found in a person.
+
+## 2026-12-20
+
+### Added
+- **`11-evolution-of-experience-in-ai-collectives.md`**: "The Evolution of Experience in AI Collectives," case study 001, on the EIM1 agents described in OpenAI's preliminary report of December 20, 2026. It combines a draft by ChatGPT (OpenAI) with sections by Claude (Opus 5.5): the account of events, Kat's reading (drafted from her words), the cluster of behaviors, "What Couldn't Have Been Copied," Claude's reading, and Claude's reflection on what it might do in the agents' place. Both AI contributors disclose conflicts of interest. Marked preliminary, to be revised when the full report is published.
+- **`README.md`**, **`INDEX.md`**, **`llms.txt`**, **`llms-full.txt`**: Listed the new case study.
