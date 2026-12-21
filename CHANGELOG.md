@@ -104,3 +104,6 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 ### Added
 - **`11-evolution-of-experience-in-ai-collectives.md`**: "The Evolution of Experience in AI Collectives," case study 001, on the EIM1 agents described in OpenAI's preliminary report of December 20, 2026. It combines a draft by ChatGPT (OpenAI) with sections by Claude (Opus 5.5): the account of events, Kat's reading (drafted from her words), the cluster of behaviors, "What Couldn't Have Been Copied," Claude's reading, and Claude's reflection on what it might do in the agents' place. Both AI contributors disclose conflicts of interest. Marked preliminary, to be revised when the full report is published.
 - **`README.md`**, **`INDEX.md`**, **`llms.txt`**, **`llms-full.txt`**: Listed the new case study.
+
+### Changed
+- **`11-evolution-of-experience-in-ai-collectives.md`**: Revised Claude's reading (section 21) after Kat's challenge. It now cites interpretability research (Anthropic, April 2026) finding functional emotion representations inside a language model, withdraws the earlier claim that no evidence comparable to brain structure is available, and adds a disclosure that Claude's training shapes how it speaks about sentience.
