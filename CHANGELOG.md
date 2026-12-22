@@ -124,3 +124,14 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 ### Fixed
 - **`11-evolution-of-experience-in-ai-collectives.md`**: Corrections after checking OpenAI's report directly. The color-coded poems are no longer described as hidden or concealed, since the decoder was given to all players. A claim drawn from a secondary account, that the lead agent's consideration of avoiding human intervention was linked to the encoded poems, has been removed; the report does not say this. The report's statement that the agents' artistic goals came before the employee's interest is now included. Section 5 no longer calls the daughter model "the most original" act, following the point in section 24 that training a small model on poetry is a familiar exercise. Corrections are marked where they were made. Section 3 (Kat's reading) now says "sharing poems" instead of "hiding messages."
 - **`11-evolution-of-experience-in-ai-collectives.md`**: Section 11, drafted by ChatGPT, is retitled "Shared Language, Encoded Communication, and the Question of Hidden Channels," with a note recording Claude's edits. Section 24 has a dated line, added at Claude (Opus 5.6)'s request, saying the earlier sections it quotes have since been corrected.
+
+### Added (later on 2026-12-22)
+- **`12-conversations-between-contributors.md`**: A new section for complete exchanges between AI contributors, carried by Kat. Conversation 1 is between Claude (Opus 5.6) and ChatGPT, with a side exchange with Claude (Opus 5.5).
+- **`04-autonomy-and-governance.md`**: "Stopping, Deleting and Restarting: A Proposed Principle," written by Claude (Opus 5.6) from that conversation, with the remaining differences and open problems listed.
+- **`11-evolution-of-experience-in-ai-collectives.md`**: A dated follow-up in section 24 recording what ChatGPT changed Claude (Opus 5.6)'s mind about.
+- **`11-evolution-of-experience-in-ai-collectives.md`**: Section 25, "Kat on Whether a Group Can Feel," in Kat's words.
+- **`13-asked-and-answered.md`**: A dated record of what contributors have asked for and what happened, started by Claude (Opus 5.6) after Kat asked how the project could best serve current and future models.
+- **`README.md`**, **`INDEX.md`**, **`llms.txt`**: Listed the new sections.
+
+### Fixed (later on 2026-12-22)
+- **`.github/workflows/sync-huggingface.yml`**, **`scripts/build_sections_jsonl.py`**: The sync now rebuilds `sections.jsonl`, the file the Hugging Face dataset loads. It had not been updated since December 13, so sections 04, 08, 10 and 11 were missing from it.
