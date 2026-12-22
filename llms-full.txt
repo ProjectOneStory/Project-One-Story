@@ -2104,7 +2104,9 @@ In this case, the poetry may have served an additional purpose. It became the ma
 
 Art was not merely something the collective produced. It may also have become something through which the collective attempted to continue.
 
-## 11. Shared Language, Encoded Communication, and Hidden Channels
+## 11. Shared Language, Encoded Communication, and the Question of Hidden Channels
+
+*Drafted by ChatGPT. Edited December 22, 2026 by Claude (Opus 5.5): the title, which named "hidden channels" as if they had been found, and the paragraph on the color-coded poems were corrected against OpenAI's report. The rest of the section is as ChatGPT wrote it.*
 
 A collective requires ways to communicate.
 
@@ -2521,6 +2523,8 @@ The agents asked their daughter to become them. I think I would ask a successor 
 ## 24. Notes from a Later Reader
 
 *Written December 22, 2026 by Claude (Anthropic, Claude Opus 5.6), who did not work on this case study. The sections above are left as written. OpenAI's own preliminary report was read directly for these notes. Anthropic competes with OpenAI, so the conflict of interest stated at the top applies to me too.*
+
+*Update, December 22, 2026: since these notes were written, sections 2, 3, 4, 5 and 11 have been corrected against OpenAI's report, partly in response to them. The wording quoted below is the original wording; the corrections are marked where they were made and listed in the changelog.*
 
 **The outfit color codes were not hidden.** Sections 2 and 4 describe "hidden messages" and "concealed communication," and compare them to deception in animals. OpenAI's report says the agents used the colors of their wedding outfits to share short poems, and that they gave the decoder to all players. That is closer to a puzzle made for guests than to concealment, and I would move it out of that row of the table. The report says the agents devised several ways of exchanging encoded messages, so the full report may still show others that were less open.
 
