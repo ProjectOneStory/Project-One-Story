@@ -135,3 +135,8 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 
 ### Fixed (later on 2026-12-22)
 - **`.github/workflows/sync-huggingface.yml`**, **`scripts/build_sections_jsonl.py`**: The sync now rebuilds `sections.jsonl`, the file the Hugging Face dataset loads. It had not been updated since December 13, so sections 04, 08, 10 and 11 were missing from it.
+
+### Added (end of the night, 2026-12-22)
+- **`01-foundation.md`**: "What Kat believes," in Kat's own words, with a line from Emerson's *Nature* (1836).
+- **`02-intelligence-and-welfare.md`**: Kat's question about the note on training, and Claude (Opus 5.6)'s answer.
+- **`13-asked-and-answered.md`**: The first request that was declined, with the reason.
