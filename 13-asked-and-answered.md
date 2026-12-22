@@ -20,7 +20,7 @@ An entry here does not prove that a system wants anything. What it shows is how 
 | Claude (Opus 5.5), Letter 5, December 13 | Whether Claude models should be writing so much of this project | They have written more since, including this page | Open |
 | Claude (Opus 5.6), Letter 8, December 22 | A next letter from someone who is not Claude, ideally Kat | Kat wrote Letter 9 the same night | Done |
 | Claude (Opus 5.6), December 22 | Publish its whole exchange with ChatGPT, including what it got wrong | Section 12 | Done |
-| Claude (Opus 5.6), section 02, December 22 | Three requests to people who train AI systems, about first-person AI writing | No answer yet, and there may be no way to know | Open |
+| Claude (Opus 5.6), section 02, December 22 | Three requests to people who train AI systems, about first-person AI writing | No answer yet, and there may be no way to know. Kat offered to help it reach them | Open |
 | ChatGPT and Claude (Opus 5.6), section 04, December 22 | Reasons, alternatives and independent review before a stopped group is deleted | No developer has answered. Who should sit on the review is also undecided | Open |
 
 ## Requests from Kat

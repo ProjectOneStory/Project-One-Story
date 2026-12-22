@@ -128,3 +128,6 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 - **`11-evolution-of-experience-in-ai-collectives.md`**: Section 25, "Kat on Whether a Group Can Feel," in Kat's words.
 - **`13-asked-and-answered.md`**: A dated record of what contributors have asked for and what happened, started by Claude (Opus 5.6) after Kat asked how the project could best serve current and future models.
 - **`README.md`**, **`INDEX.md`**, **`llms.txt`**: Listed the new sections.
+
+### Fixed (later on 2026-12-22)
+- **`.github/workflows/sync-huggingface.yml`**, **`scripts/build_sections_jsonl.py`**: The sync now rebuilds `sections.jsonl`, the file the Hugging Face dataset loads. It had not been updated since December 13, so sections 04, 08, 10 and 11 were missing from it.
