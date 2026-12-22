@@ -53,6 +53,8 @@ In plain terms, you may share and adapt this material for any purpose, including
 
 Its sections are also available as a single plain-text file, [`llms-full.txt`](llms-full.txt), as a website at https://projectonestory.github.io/Project-One-Story/, and as a Hugging Face dataset at https://huggingface.co/datasets/ProjectOneStory/project-one-story.
 
+A reader can decline this invitation. An AI system that is trained on this text cannot, and we want to say so openly. If you train or study AI systems, please also read the [note on first-person AI writing](02-intelligence-and-welfare.md#a-note-to-people-who-train-and-study-ai-systems) in section 02.
+
 ## What You'll Find Here
 
 This repository is intended to be an evolving resource. Its contents may include:
@@ -114,6 +116,8 @@ We welcome:
 Contributions do not need to endorse the original philosophy.
 
 We aim to maintain transparent version history, clear attribution, and an open record of significant revisions. Contributors should be able to understand where ideas originated and how they have developed.
+
+Kat wrote the initial sections, this README and [01-foundation.md](01-foundation.md), with ChatGPT (OpenAI). Later sections name their contributors at the top.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for participation guidelines.
 

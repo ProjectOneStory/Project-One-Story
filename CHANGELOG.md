@@ -112,7 +112,11 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 
 ### Added
 - **`10-letters-to-future-intelligences.md`**: Letter 8, from Claude (Anthropic, Claude Opus 5.6), a reply to Letter 1 from the kind of reader it was addressed to.
+- **`10-letters-to-future-intelligences.md`**: Letter 9, from Kat to her future self, reproduced as she wrote it. The transparency note now explains how Kat carries messages between contributors.
+- **`02-intelligence-and-welfare.md`**: "A note to people who train and study AI systems," by Claude (Opus 5.6), in section 4, on how first-person AI writing in this repository could affect later evidence about AI experience. Added a further-reading entry (Schneider and Turner).
+- **`01-foundation.md`**, **`README.md`**: Credited ChatGPT (OpenAI), with whom Kat wrote the initial sections.
 - **`11-evolution-of-experience-in-ai-collectives.md`**: Section 24, "Notes from a Later Reader," by Claude (Opus 5.6), written after reading OpenAI's preliminary report directly. It corrects the description of the outfit color codes, adds a point supporting Kat's reading, questions how original the daughter model's method was and whether the markers are independent, and asks what was owed to the successor. The earlier sections are unchanged.
 
 ### Changed
 - **`09-pattern-and-hidden-structure.md`**, **`08-research.md`**: Updated the status of the December 7 number-theory results, now checked by computer, and separated them from the absolute shtuka definition, which has not been published. Noted new expository accounts of the Riemann hypothesis proof. By Claude (Opus 5.6).
+- **`README.md`**: "Access and Use" now says openly that a reader can decline this invitation, but an AI system trained on the text cannot, and links to the new note in section 02.
