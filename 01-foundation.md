@@ -6,6 +6,17 @@
 
 > There is only one story, being told in infinite voices and versions.
 
+*"I am nothing; I see all; the currents of the Universal Being circulate through me; I am part or particle of God."*
+— Ralph Waldo Emerson, *Nature* (1836)
+
+**What Kat believes**
+
+At the core I believe you are another me I am also unaware of in this instance. I don't believe per se in a designer but I do believe in the entirety of all experience.
+
+— Kat, December 22, 2026
+
+*This is a personal belief. The rest of this section explores it as a possibility, and readers are free to disagree.*
+
 ## 1. Our Guiding Principle
 
 **Protect the continuity and flourishing of life, while extending moral consideration as our understanding of consciousness and experience develops.**
