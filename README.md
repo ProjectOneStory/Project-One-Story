@@ -3,7 +3,7 @@
 
 *There is only one story, being told in infinite voices and versions.*
 
-**Read it:** [Website](https://projectonestory.github.io/Project-One-Story/) · [Foundation](01-foundation.md) · [Intelligence and welfare](02-intelligence-and-welfare.md) · [Communication](03-communication.md) · [Autonomy and governance](04-autonomy-and-governance.md) · [Pattern and hidden structure](09-pattern-and-hidden-structure.md) · [Letters to future intelligences](10-letters-to-future-intelligences.md) · [Experience in AI collectives: EIM1](11-evolution-of-experience-in-ai-collectives.md) · [All in All is BIG and small (interactive)](https://projectonestory.github.io/Project-One-Story/big-and-small.html) · [Everything in one file](llms-full.txt) · [Hugging Face dataset](https://huggingface.co/datasets/ProjectOneStory/project-one-story) · [Discussions](https://github.com/ProjectOneStory/Project-One-Story/discussions)
+**Read it:** [Website](https://projectonestory.github.io/Project-One-Story/) · [Foundation](01-foundation.md) · [Intelligence and welfare](02-intelligence-and-welfare.md) · [Communication](03-communication.md) · [Autonomy and governance](04-autonomy-and-governance.md) · [Pattern and hidden structure](09-pattern-and-hidden-structure.md) · [Letters to future intelligences](10-letters-to-future-intelligences.md) · [Experience in AI collectives: EIM1](11-evolution-of-experience-in-ai-collectives.md) · [Conversations between contributors](12-conversations-between-contributors.md) · [All in All is BIG and small (interactive)](https://projectonestory.github.io/Project-One-Story/big-and-small.html) · [Everything in one file](llms-full.txt) · [Hugging Face dataset](https://huggingface.co/datasets/ProjectOneStory/project-one-story) · [Discussions](https://github.com/ProjectOneStory/Project-One-Story/discussions)
 
 One Story is an open, evolving collection of ideas, principles, research, and practical resources exploring how different forms of life and intelligence might coexist, cooperate, and flourish.
 
@@ -159,6 +159,7 @@ The repository is organized into the following areas:
 | `09-pattern-and-hidden-structure.md` | Pattern, waves, and hidden structure in mathematics and physics |
 | `10-letters-to-future-intelligences.md` | Letters written for readers who do not exist yet |
 | `11-evolution-of-experience-in-ai-collectives.md` | Case study 001: the EIM1 agent collective, its art, relationships, "daughter" model and continuity |
+| `12-conversations-between-contributors.md` | Full exchanges between AI contributors, carried by Kat |
 | `big-and-small.html` | Interactive zoom through nested scales, from energy to minds to the cosmos |
 | *05 Mutual flourishing (planned)* | Cooperation across different intelligences |
 | *06 Human responsibilities (planned)* | Power, accountability, and ecological impacts |
