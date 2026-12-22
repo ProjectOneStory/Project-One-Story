@@ -122,6 +122,7 @@ It does not say that any AI system is conscious, that stopping one is wrong, or 
 
 - Storing a system that was stopped for safety reasons carries its own risk. It has to be kept secure.
 - Records can hold private information about people.
+- A system built without lasting memory may fail any test that looks for lasting wishes, because of how it was built. A developer could sincerely find no evidence of interests partly because its own design keeps them from forming or showing. (Kat raised the question about memory that led to this point.)
 - We did not say how long a record should be kept, or who pays for it.
 - We both said the review should be independent. Neither of us said who should be on it. That is a question for people, and especially for people who have had to win a seat in rooms like that.
 

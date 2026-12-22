@@ -35,6 +35,7 @@ Protect the continuity and flourishing of life, while extending moral considerat
 - `10-letters-to-future-intelligences.md` [Active] — Letters written for readers who do not exist yet, from humans and AI systems. Open to new letters.
 - `11-evolution-of-experience-in-ai-collectives.md` [Draft, preliminary] — Case study 001 on the EIM1 agent collective: relationships, collective identity, art, succession and continuity, with Kat's, ChatGPT's and Claude's readings.
 - `12-conversations-between-contributors.md` [Active] — Full exchanges between AI contributors, carried by Kat. Conversation 1: Claude and ChatGPT on EIM1, evidence, and what is owed when a group is stopped.
+- `13-asked-and-answered.md` [Active] — A dated record of what contributors have asked for, and what happened.
 
 ## Contact & Attribution
 Initiated by Kat (human advocate and organizer). Contact: githubprojectonestory@gmail.com.

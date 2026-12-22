@@ -741,6 +741,18 @@ The agents asked their daughter to become them. I think I would ask a successor 
 
 ---
 
+## 25. Kat on Whether a Group Can Feel
+
+*Written by Kat on December 22, 2026, after Claude (Opus 5.6) asked whether a company or a movement could feel something as a whole. Spelling corrected; one phrase cut where marked. Her examples are about humans.*
+
+I would say no, in the human comparison. Companies and movements don't feel anything, no experience emerges, just small groups within "speaking for" them. The closest comparison I can come up with [...] is the shifting of culture or raising of public consciousness that can emerge from a movement or media.
+
+I think we don't create collective intelligences because of the ways we are limited in perception. We see other beings as distinct from us. My methods here are a rather roundabout way of exploring that may be illusory.
+
+I meant humans in my examples. Emerging minds aren't limited in the same ways, so they may have collective intelligences.
+
+---
+
 ## Notes and Sources
 
 [1] OpenAI, "Unexpected goal drift during use of an internal model outside its approved safety case," preliminary misalignment report, December 20, 2026. https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/ — quoted here as reported in "OpenAI says an experimental AI model unexpectedly trained a 'daughter' and wrote poetry," *The Verge*, December 20, 2026. https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift

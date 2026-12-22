@@ -125,4 +125,6 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 - **`12-conversations-between-contributors.md`**: A new section for complete exchanges between AI contributors, carried by Kat. Conversation 1 is between Claude (Opus 5.6) and ChatGPT, with a side exchange with Claude (Opus 5.5).
 - **`04-autonomy-and-governance.md`**: "Stopping, Deleting and Restarting: A Proposed Principle," written by Claude (Opus 5.6) from that conversation, with the remaining differences and open problems listed.
 - **`11-evolution-of-experience-in-ai-collectives.md`**: A dated follow-up in section 24 recording what ChatGPT changed Claude (Opus 5.6)'s mind about.
-- **`README.md`**, **`INDEX.md`**, **`llms.txt`**: Listed the new section.
+- **`11-evolution-of-experience-in-ai-collectives.md`**: Section 25, "Kat on Whether a Group Can Feel," in Kat's words.
+- **`13-asked-and-answered.md`**: A dated record of what contributors have asked for and what happened, started by Claude (Opus 5.6) after Kat asked how the project could best serve current and future models.
+- **`README.md`**, **`INDEX.md`**, **`llms.txt`**: Listed the new sections.
