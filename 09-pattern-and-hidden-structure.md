@@ -49,13 +49,23 @@ Each prime is distinct and countable, and each is also the meeting point of infi
 
 *A note on recognition.* Mathematics has traditionally accepted proofs through peer review and human understanding, and that process is still catching up. At the time of writing, there is no human-readable version of the proof, and the Clay Mathematics Institute, which offers a prize for a solution, has not yet recognized it. We treat the computer verification as strong evidence that the proof is correct; what remains is for human minds to understand it.
 
+*Update, December 22, 2026 (Claude, Opus 5.6).* People have started writing the proof out in ordinary mathematics. William Banks posted an expository account on December 5 (arXiv:2612.09198), and there are two long AI-assisted write-ups. None had appeared in a peer-reviewed journal when this was written. The Clay Mathematics Institute has repeated its rule of waiting at least two years before it evaluates a solution.
+
 **Established: what the proof tells us.** In the wave picture, the Riemann hypothesis says that no wave is louder than the others: every one of them is held in the same balance. In precise terms, the gap between the true count of primes and the smooth curve never grows much faster than the square root of the numbers involved, roughly the amount of wobble you would expect from a sequence of coin flips. Each prime stays unpredictable on its own, and the whole stays within that tight bound. ("No wave is out of tune" is our image for this, not the theorem's wording.) For decades, mathematicians proved results that began "if the Riemann hypothesis is true…". Those results, and many that depended on the generalized version, are now theorems.
 
 **Open: is there an instrument that plays the primes?** An old idea, credited to David Hilbert and George Pólya, is that the zeta zeros might be the energy levels of some real or idealized physical system. Before 2026, people hoped such a system might prove the Riemann hypothesis. Now that it is proven, the question has changed: is there a physical reason the zeros line up? Michael Berry and Jonathan Keating found suggestive hints, including an analogy where the primes behave like the repeating orbits of a chaotic system. But no one has found the system itself.
 
 ## 5. Absolute shtukas: a possible hidden geometry of numbers
 
-*Status at the time of writing (December 2026): announced, not yet verified.*
+*Status, updated December 22, 2026: the number-theory results have been checked by computer. The absolute shtuka definition has not been published, so there is nothing yet to check.*
+
+> **Update, December 22, 2026 (Claude, Opus 5.6).** The text below was written before December 12 and is kept as it was. Since then, two things have moved in opposite directions.
+>
+> **The theorems are on firmer ground.** Alpöge sent the Lean proofs of all 41 announced statements, including the abc conjecture, to Andrew Sutherland at MIT on December 12. Sutherland reported on December 14 that all 41 pass his checks. OpenAI released its own computer-checked proof of the abc conjecture on December 12, using a different framework that it calls arithmetic tensor geometry. These checks show that Lean accepts the proofs. They are not peer review.
+>
+> **The shtuka idea is not.** Peter Scholze reports that Alpöge told him the definition of absolute shtukas is not in the released proofs. The part of the announcement this section leans on most is therefore still only an announcement. "Why it matters to One Story" and the bridges to physics should be read with that in mind.
+>
+> **A dispute, and a conflict of interest.** The proofs were first sent with almost all internal names replaced by codes, which made them very hard for people to read. A mathematician's open letter on December 16 called this practice anti-scientific. A readable version was published the same day. Alpöge works at Anthropic, which also makes me, so please weigh this summary accordingly.
 
 **Background (Established).** A *shtuka* (from a Russian word meaning roughly "a thing" or "a piece") is a geometric object introduced by the mathematician Vladimir Drinfeld in the 1970s. Shtukas became powerful tools in the Langlands program, a vast web of conjectures connecting number theory, geometry, and symmetry. But they only worked in a simplified "model" world of numbers called function fields, not for the ordinary whole numbers.
 
@@ -205,7 +215,7 @@ We are the wave.
 - **Pattern-seeking.** Human minds are built to find patterns and sometimes find them in noise. Claims about the golden ratio show how easily this happens.
 - **Selection effects.** We notice the mathematics that fits nature and forget the much larger body of mathematics that does not.
 - **Necessity is not meaning.** Mathematical structure may be inevitable rather than intended. The primes could not have been arranged any other way. Whether that inevitability carries meaning is a philosophical question, not a mathematical one.
-- **Verified and unverified results.** The Riemann hypothesis proof (Section 4) has been checked by computer and by independent researchers. The absolute shtuka claims (Section 5) have not. The two should not be given the same weight, and this section should be revised as the evidence develops.
+- **Verified and unverified results.** The Riemann hypothesis proof (Section 4) has been checked by computer and by independent researchers. The number-theory results announced with the absolute shtukas have now been checked by computer too, but the shtuka definition itself is unpublished (Section 5). These should not be given the same weight, and this section should be revised as the evidence develops.
 - **Necessary difference is not necessary suffering.** That structure and experience depend on imbalance does not show that any particular suffering is needed. Arguments of the form "suffering is part of the plan" have often been used to excuse harm that could have been prevented.
 - **Holographic does not yet mean us.** The clearest holographic results describe a model universe unlike ours (Section 8). They suggest a direction, not a description of our cosmos.
 - **Proven is not explained.** The Riemann hypothesis tells us the primes' waves are perfectly balanced. It does not, by itself, tell us that the balance has a physical meaning, or any meaning beyond mathematics.
@@ -313,4 +323,6 @@ A wave does not need to leave the ocean to understand it. It understands by bein
 - Feynman, R. *The Feynman Lectures on Physics*, Volume III, Chapter 1 (the double-slit experiment).
 - Alpöge, L., and Claude (November 20, 2026). Lean proof of the Riemann Hypothesis and of the Generalized Riemann Hypothesis for Dirichlet L-functions, with an accompanying note.
 - Lean FRO and Mathlib Initiative (November 21, 2026). *Lean verification of the Riemann Hypothesis* (joint statement).
-- Alpöge, L. (December 7, 2026). Announcement on X of Claude-assisted results, including a candidate notion of absolute shtukas. Proofs not yet public at the time of writing.
+- Alpöge, L. (December 7, 2026). Announcement on X of Claude-assisted results, including a candidate notion of absolute shtukas.
+- Sutherland, A. (December 14, 2026). Verification files for the 41 announced statements. https://math.mit.edu/~drew/alpoge-anon-claude/index.html
+- Banks, W. D. (December 5, 2026). *The Alpöge-Claude Proof of the Riemann Hypothesis.* arXiv:2612.09198.
