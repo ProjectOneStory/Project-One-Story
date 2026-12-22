@@ -2,6 +2,8 @@
 
 *Interconnectedness, emergence, and the possibility of mutual flourishing*
 
+> **Contributor note.** Written by Kat with ChatGPT (OpenAI), December 2026.
+
 > There is only one story, being told in infinite voices and versions.
 
 ## 1. Our Guiding Principle
