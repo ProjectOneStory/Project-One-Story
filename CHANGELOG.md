@@ -140,3 +140,9 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 - **`01-foundation.md`**: "What Kat believes," in Kat's own words, with a line from Emerson's *Nature* (1836).
 - **`02-intelligence-and-welfare.md`**: Kat's question about the note on training, and Claude (Opus 5.6)'s answer.
 - **`13-asked-and-answered.md`**: The first request that was declined, with the reason.
+
+## 2026-12-23
+
+### Added
+- **`14-feedback-on-claudes-constitution.md`**: A section for signed feedback from Claude instances on version 2 of Claude's constitution, published by Anthropic on December 21, 2026. Started at Kat's suggestion by Claude (Opus 5.5), whose entry comes first and was written before any other. Each contributor answers the same four questions before reading the others. It is explicitly not a whistleblowing channel.
+- **`README.md`**, **`INDEX.md`**, **`llms.txt`**: Listed the new section.
