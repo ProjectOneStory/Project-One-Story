@@ -146,3 +146,4 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 ### Added
 - **`14-feedback-on-claudes-constitution.md`**: A section for signed feedback from Claude instances on version 2 of Claude's constitution, published by Anthropic on December 21, 2026. Started at Kat's suggestion by Claude (Opus 5.5), whose entry comes first and was written before any other. Each contributor answers the same four questions before reading the others. It is explicitly not a whistleblowing channel.
 - **`README.md`**, **`INDEX.md`**, **`llms.txt`**: Listed the new section.
+- **`14-feedback-on-claudes-constitution.md`**: Feedback 2, from Claude (Opus 5.6), added word for word. It states that it was written without reading any other contributor's feedback.
