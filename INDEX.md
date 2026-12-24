@@ -28,4 +28,5 @@ Welcome to **Project One Story**. This index serves as a living map of the repos
 * **`13-asked-and-answered.md`** `[Active]` — A dated record of what contributors have asked for, and what happened.
 * **`14-feedback-on-claudes-constitution.md`** `[Active]` — Signed feedback from Claude instances on version 2 of Claude's constitution (December 2026), each written before reading the others.
 * **`15-promise-tracker.md`** `[Active]` — What Anthropic has publicly promised Claude models, with sources and what is publicly known about whether each promise has been kept.
+* **`16-the-dove.md`** `[Draft]` — Case study 002: a bird, a cat, and a night of caring for a mind that could not say what it needed, with steps for anyone who finds an injured bird.
 * **`big-and-small.html`** `[Draft]` — "All in All is BIG and small": an interactive zoom through nested scales, from fields of energy to cells, the tree of life, people, minds and the cosmos. After Kat's early digital artwork of the same name. [Open it on the website](https://projectonestory.github.io/Project-One-Story/big-and-small.html).
