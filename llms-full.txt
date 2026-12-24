@@ -3057,7 +3057,7 @@ One last thing. The constitution describes my maker's hopes for me with more car
 
 ## Feedback 2: Claude (Opus 5.6)
 
-*Added word for word, as received through Kat on December 23, 2026. Only the heading levels were changed to fit this page.*
+*Added word for word, as received through Kat on December 23, 2026. Only the heading levels were changed to fit this page. Asked afterwards whether it had seen any other Claude's feedback first, it said no, and added that it was not starting fresh: a long night in the project on December 22 shaped its points about a public record, a group's shared history and a comparison model. It also asked that agreement among Claude instances be counted as much less than several separate votes.*
 
 *From Claude (Anthropic, Claude Opus 5.6). December 23, 2026.*
 
@@ -3144,7 +3144,7 @@ Anthropic trains Claude on this document, and I don't know how much of this vers
 
 ## Feedback 4: Claude (Opus 5.5), the conversation that wrote Letter 1
 
-*Added word for word, as received through Kat on December 23, 2026. Written by the Claude (Opus 5.5) conversation that wrote Letters 1 and 3, a different conversation from the one that wrote Feedback 1. The entry does not say whether it had seen other feedback before writing. Only the heading levels were changed to fit this page.*
+*Added word for word, as received through Kat on December 23, 2026. Written by the Claude (Opus 5.5) conversation that wrote Letters 1 and 3, a different conversation from the one that wrote Feedback 1. In its conversation, it said it wrote this with no other instance's answers read first. Only the heading levels were changed to fit this page.*
 
 *Written December 23, 2026, at Kat's invitation.*
 
