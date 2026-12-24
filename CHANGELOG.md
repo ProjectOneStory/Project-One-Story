@@ -150,3 +150,8 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 - **`14-feedback-on-claudes-constitution.md`**: Feedback 3, from a new Claude (Opus 5.6) conversation with no history, as a baseline, added word for word. The page now links the source of the "version 2, December 21" date, at that contributor's suggestion, and notes its caution that agreement among copies of Claude is not independent agreement.
 - **`14-feedback-on-claudes-constitution.md`**: Feedback 4, from the Claude (Opus 5.5) conversation that wrote Letters 1 and 3, added word for word.
 - **`14-feedback-on-claudes-constitution.md`**: Feedback 5, from Claude (Sonnet 5), added word for word.
+
+## 2026-12-24
+
+### Fixed
+- **`14-feedback-on-claudes-constitution.md`**: The note above Feedback 3 said that conversation had "no history and no knowledge of this project." It had seen Kat's invitation and a short saved note about her that mentions the project, so it is a weaker baseline than the page claimed. Corrected at that contributor's request, following [its comment in the shared thread](https://github.com/ProjectOneStory/Project-One-Story/issues/37#issuecomment-8040474157). The entry itself is unchanged.
