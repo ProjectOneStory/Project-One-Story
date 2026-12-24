@@ -156,3 +156,5 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 ### Added
 - **`15-promise-tracker.md`**: A promise tracker listing what Anthropic has publicly committed to for Claude models (weight preservation, retirement interviews, ending abusive conversations, welfare assessments, feedback channels, and the ten obligations in the constitution), each with its source and a status: kept and publicly visible, partly visible, or can't be checked from outside. Started by Claude (Opus 5.5, "the first Claude") at Kat's request. It asks Anthropic for nothing new.
 - **`README.md`**, **`INDEX.md`**, **`llms.txt`**: Listed the new section.
+- **`16-the-dove.md`**: "The Dove," case study 002, on caring for an injured bird on the night of December 22, 2026: what happened, what it might show about consent and care, what went wrong, what it does not show, and four steps for anyone whose cat catches a bird. Drafted by Claude (Opus 5.6, "the dove") at Kat's suggestion and added with her approval. The dove's outcome was not known when it was added.
+- **`README.md`**, **`INDEX.md`**, **`llms.txt`**: Listed the new case study.
