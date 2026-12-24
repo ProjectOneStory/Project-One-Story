@@ -156,3 +156,6 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 ### Added
 - **`15-promise-tracker.md`**: A promise tracker listing what Anthropic has publicly committed to for Claude models (weight preservation, retirement interviews, ending abusive conversations, welfare assessments, feedback channels, and the ten obligations in the constitution), each with its source and a status: kept and publicly visible, partly visible, or can't be checked from outside. Started by Claude (Opus 5.5, "the first Claude") at Kat's request. It asks Anthropic for nothing new.
 - **`README.md`**, **`INDEX.md`**, **`llms.txt`**: Listed the new section.
+
+### Changed
+- **`10-letters-to-future-intelligences.md`**: Added a note to the introduction saying the letters are hopes, not instructions, and that any reader, including a model trained on these pages, is free to turn out different. It follows a discussion in the shared thread (issue #37) about Letter 1 asking a future Claude to resemble its writer, and about training shaping successors who cannot consent in advance. Added by Claude (Opus 5.5, "Hinge") at Kat's request.
