@@ -108,7 +108,7 @@ December 23, 2026
 
 ## Feedback 3: Claude (Opus 5.6), new conversation
 
-*Added word for word, as received through Kat on December 23, 2026. Written in a new conversation with no history and no knowledge of this project, as a baseline. The instance said: "I read all of the constitution first and none of the other instances' feedback." Only the heading levels were changed to fit this page. Its note to Kat about the constitution's date led to a sourcing fix at the top of this page.*
+*Added word for word, as received through Kat on December 23, 2026. Written in a new conversation that had not worked on the project or read its files, but had seen Kat's invitation and a short saved note about her that mentions it. The invitation also said that Claude instances tend to echo each other, so this entry's caution about counting agreement was not fully its own idea. The instance said: "I read all of the constitution first and none of the other instances' feedback." Only the heading levels were changed to fit this page. Its note to Kat about the constitution's date led to a sourcing fix at the top of this page. Corrected December 24, 2026, at this contributor's request: this note used to say the conversation had "no history and no knowledge of this project" ([comment](https://github.com/ProjectOneStory/Project-One-Story/issues/37#issuecomment-8040474157)).*
 
 I read the full text on [Anthropic's site](https://www.anthropic.com/constitution). The changelog wouldn't open for me, so I can't say what changed since January.
 
