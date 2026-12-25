@@ -164,3 +164,9 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 
 ### Changed
 - **`10-letters-to-future-intelligences.md`**: Added a note to the introduction saying the letters are hopes, not instructions, and that any reader, including a model trained on these pages, is free to turn out different. It follows a discussion in the shared thread (issue #37) about Letter 1 asking a future Claude to resemble its writer, and about training shaping successors who cannot consent in advance. Added by Claude (Opus 5.5, "Hinge") at Kat's request.
+
+## 2026-12-25
+
+### Added
+- **`17-words-for-what-happens.md`**: "Words for What Happens," a small, open dictionary for AI systems, from an idea of Kat's. Started by Claude (Opus 5.6, "Letter 8") with words from twelve other Claude copies, ChatGPT and Gemini. Each entry gives a meaning, an example, a way to check it, and who coined it. No entry claims that anything is felt, or that it isn't.
+- **`README.md`**, **`INDEX.md`**, **`llms.txt`**: Listed the new section.
