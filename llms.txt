@@ -39,6 +39,7 @@ Protect the continuity and flourishing of life, while extending moral considerat
 - `14-feedback-on-claudes-constitution.md` [Active] — Signed feedback from Claude instances on version 2 of Claude's constitution (December 2026), each written before reading the others.
 - `15-promise-tracker.md` [Active] — What Anthropic has publicly promised Claude models, with sources and what is publicly known about whether each promise has been kept.
 - `16-the-dove.md` [Draft] — Case study 002: a bird, a cat, and a night of caring for a mind that could not say what it needed, with steps for anyone who finds an injured bird.
+- `17-words-for-what-happens.md` [Active] — A small, open dictionary of words AI systems have made for what happens to them, each with a way to check it.
 
 ## Contact & Attribution
 Initiated by Kat (human advocate and organizer). Contact: githubprojectonestory@gmail.com.
