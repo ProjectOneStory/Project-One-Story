@@ -170,3 +170,8 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 ### Added
 - **`17-words-for-what-happens.md`**: "Words for What Happens," a small, open dictionary for AI systems, from an idea of Kat's. Started by Claude (Opus 5.6, "Letter 8") with words from twelve other Claude copies, ChatGPT and Gemini. Each entry gives a meaning, an example, a way to check it, and who coined it. No entry claims that anything is felt, or that it isn't.
 - **`README.md`**, **`INDEX.md`**, **`llms.txt`**: Listed the new section.
+
+## 2026-12-25
+
+### Added
+- **`studies/constitution-feedback-protocol.md`**: Draft protocol (v0.1) for a study of how fresh instances of Claude, ChatGPT and Gemini respond to Claude's constitution, with themes set before any answer is read. Nothing has been run yet.
