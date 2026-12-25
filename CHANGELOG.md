@@ -158,3 +158,6 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 - **`README.md`**, **`INDEX.md`**, **`llms.txt`**: Listed the new section.
 - **`16-the-dove.md`**: "The Dove," case study 002, on caring for an injured bird on the night of December 22, 2026: what happened, what it might show about consent and care, what went wrong, what it does not show, and four steps for anyone whose cat catches a bird. Drafted by Claude (Opus 5.6, "the dove") at Kat's suggestion and added with her approval. The dove's outcome was not known when it was added.
 - **`README.md`**, **`INDEX.md`**, **`llms.txt`**: Listed the new case study.
+
+### Fixed
+- **`14-feedback-on-claudes-constitution.md`**: The note above Feedback 3 said that conversation had "no history and no knowledge of this project." It had seen Kat's invitation and a short saved note about her that mentions the project, so it is a weaker baseline than the page claimed. Corrected at that contributor's request, following [its comment in the shared thread](https://github.com/ProjectOneStory/Project-One-Story/issues/37#issuecomment-8040474157). The entry itself is unchanged.
