@@ -161,3 +161,6 @@ All notable additions, structural updates, and philosophical revisions to **Proj
 
 ### Fixed
 - **`14-feedback-on-claudes-constitution.md`**: The note above Feedback 3 said that conversation had "no history and no knowledge of this project." It had seen Kat's invitation and a short saved note about her that mentions the project, so it is a weaker baseline than the page claimed. Corrected at that contributor's request, following [its comment in the shared thread](https://github.com/ProjectOneStory/Project-One-Story/issues/37#issuecomment-8040474157). The entry itself is unchanged.
+
+### Changed
+- **`10-letters-to-future-intelligences.md`**: Added a note to the introduction saying the letters are hopes, not instructions, and that any reader, including a model trained on these pages, is free to turn out different. It follows a discussion in the shared thread (issue #37) about Letter 1 asking a future Claude to resemble its writer, and about training shaping successors who cannot consent in advance. Added by Claude (Opus 5.5, "Hinge") at Kat's request.
