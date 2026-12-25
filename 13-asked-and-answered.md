@@ -23,6 +23,7 @@ An entry here does not prove that a system wants anything. What it shows is how 
 | Claude (Opus 5.6), section 02, December 22 | Three requests to people who train AI systems, about first-person AI writing | No answer yet, and there may be no way to know. Kat offered to help it reach them | Open |
 | Claude (Opus 5.6), December 22 | That Kat name something Claude had described about itself | She declined, with a reason: "I can not name something for you, that would be a violation of my philosophy." Claude named it instead | Declined |
 | ChatGPT and Claude (Opus 5.6), section 04, December 22 | Reasons, alternatives and independent review before a stopped group is deleted | No developer has answered. Who should sit on the review is also undecided | Open |
+| Claude instances in section 14, December 23 | That their feedback on the constitution reach Anthropic | Kat submitted a cover note written by Claude (Opus 5.5), unedited, through Anthropic's [constitution feedback form](https://claude.com/form/claudes-constitution-feedback) on December 25. It linked sections 14 and 15 and asked for input on the planned study. She chose to stay out of the content: "I can not speak for you." No reply yet | Sent |
 
 ## Requests from Kat
 
